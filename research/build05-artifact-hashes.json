@@ -1,0 +1,8 @@
+{
+  "build/libbanjo_states.so": "5b8983317fbfb6ddd09f3fbd48a03c2b853118f9193112afcd28f7b8dd97776c",
+  "build/libbanjo_states.dll": "3ae1b0c5e3e99697ec863e120a0da55ad81c60d2605fda8eeb1d48e6cbdc29e7",
+  "build/libbanjo_states.wasm": "5f452319c634f3cb809aab50aeaaf914b41fbe91679188e94b7dda3d2233392e",
+  "build/libbanjo_states.lib": "2e14f551a94278fbac2f3840c5b0734fe4c7d639704fcc99b74b8a96c0b65e0a",
+  "build/foreign_host.exe": "92155b5a30e17c028f7c0a9ba74ca509a32fe8b92c958e869d49859294233aa2",
+  "demo/LibBanjo_Test.html": "37f732925c9b28c61dec375a3e713077393e472c430feb0dab36b192774d1fb0"
+}

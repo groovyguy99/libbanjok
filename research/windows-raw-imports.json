@@ -1,0 +1,27 @@
+{
+  "libbanjo_states.dll": {
+    "imports": [
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "KERNEL32.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll"
+    ],
+    "export_count": 50
+  },
+  "foreign_host.exe": {
+    "imports": [
+      "KERNEL32.dll",
+      "msvcrt.dll",
+      "libbanjo_states.dll"
+    ]
+  },
+  "audio_host.exe": {
+    "imports": [
+      "KERNEL32.dll",
+      "msvcrt.dll",
+      "libbanjo_states.dll"
+    ]
+  }
+}

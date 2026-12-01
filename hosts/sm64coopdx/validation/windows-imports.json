@@ -1,0 +1,24 @@
+{
+  "executable_imports": [
+    "ADVAPI32.dll",
+    "bcrypt.dll",
+    "comdlg32.dll",
+    "GDI32.dll",
+    "IMM32.dll",
+    "IPHLPAPI.DLL",
+    "KERNEL32.dll",
+    "msvcrt.dll",
+    "ole32.dll",
+    "OLEAUT32.dll",
+    "OPENGL32.dll",
+    "SETUPAPI.dll",
+    "SHELL32.dll",
+    "SHLWAPI.dll",
+    "USER32.dll",
+    "VERSION.dll",
+    "WININET.dll",
+    "WINMM.dll",
+    "WS2_32.dll",
+    "libbanjo_states.dll"
+  ]
+}

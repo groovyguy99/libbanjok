@@ -1,0 +1,34 @@
+{
+  "build": "0.7",
+  "complete_full_moveset_library": false,
+  "original_state_entries_registered": 154,
+  "original_move_helper_bodies_verified": 771,
+  "original_support_bodies_verified": 307,
+  "original_animation_clips": 114,
+  "renderable_forms": 7,
+  "rgba_textures": 70,
+  "decoded_sound_records": 463,
+  "original_state_interrupts_exposed": true,
+  "browser_original_sample_playback": true,
+  "native_linux_tests": true,
+  "browser_wasm_tested": "0.5 baseline; no new browser deliverable in 0.7",
+  "native_windows_executed": "0.6 SM64 build reported running by user; 0.7 cross-built, playback/rendering need Windows retest",
+  "windows_x64_dll_cross_built": true,
+  "retail_host_game_integrated": true,
+  "sanitizer_ticks": 36000,
+  "remaining": [
+    "complete receiving-game adapters",
+    "full world actor/material/map/environment branches",
+    "full particles, camera and dialogue presentation",
+    "original-game fidelity comparison",
+    "Windows confirmation of 0.7 texture/audio corrections"
+  ],
+  "receiving_game_integration": {
+    "target": "SM64CoopDX v1.5.1",
+    "scope": "experimental local player adapter",
+    "linux_actual_game_smoke_test": true,
+    "windows_executed": false,
+    "complete_game_wide_compatibility": false
+  },
+  "texture_rsp_scale_and_addressing_preserved": true
+}

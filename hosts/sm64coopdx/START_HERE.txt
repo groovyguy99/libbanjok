@@ -1,0 +1,15 @@
+Banjo in SM64CoopDX — Test 02
+
+Extract the WHOLE ZIP into a new folder. Put your original US Super Mario 64
+.z64 ROM beside sm64coopdx.exe, then run START_BANJO.bat.
+
+This revision corrects the texture coordinate scale/addressing and adds audio
+format conversion and backend/device fallback. If still silent, try
+START_BANJO_COMPAT_AUDIO.bat and send save/banjo-audio.log.
+
+The normal launcher uses Windows default audio. The compatibility launcher
+requests DirectSound. Neither changes your system audio settings.
+
+See SM64_INTEGRATION.md for controls and implementation limits. Raw LibBanjo
+is provided as a separate download. This is an experimental local-player test.
+Windows playback still requires confirmation on the target PC.

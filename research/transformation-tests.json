@@ -1,0 +1,37 @@
+{
+  "2": {
+    "idle": 53,
+    "walk": 54,
+    "jump": 55,
+    "death": 67,
+    "walk_jump_land_hurt_death": "passed"
+  },
+  "3": {
+    "idle": 72,
+    "walk": 73,
+    "jump": 74,
+    "death": 78,
+    "walk_jump_land_hurt_death": "passed"
+  },
+  "4": {
+    "idle": 103,
+    "walk": 104,
+    "jump": 105,
+    "death": 109,
+    "walk_jump_land_hurt_death": "passed"
+  },
+  "5": {
+    "idle": 94,
+    "walk": 95,
+    "jump": 96,
+    "death": 100,
+    "walk_jump_land_hurt_death": "passed"
+  },
+  "6": {
+    "idle": 133,
+    "walk": 134,
+    "jump": 135,
+    "death": 138,
+    "walk_jump_land_hurt_death": "passed"
+  }
+}

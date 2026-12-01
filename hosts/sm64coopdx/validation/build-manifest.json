@@ -1,0 +1,11 @@
+{
+  "target_source_commit": "8cd6e5977d9f920d51ca71f2c61801d019ed79c6",
+  "runtime_version": "0.7",
+  "linux_game_smoke": "passed; see smoke-results.json",
+  "windows_execution": "0.6 confirmed playable by user; 0.7 cross-built, target playback/render retest pending",
+  "sha256": {
+    "sm64coopdx.exe": "c5222d415d8cf52e66502c6e249e0e0a425dc62f98a79e769ba223620244661c",
+    "libbanjo_states.dll": "1c00533541f3cddaae7b70193744333d422e4e46eeaa7c30f3335b228e3257a0",
+    "Source_Changes/sm64coopdx-banjo.patch": "b8026b3a63e75a82c2f7e8df7a6c5abcf12325c1e2acc767b09cb3e9a1567436"
+  }
+}

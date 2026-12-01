@@ -1,0 +1,2759 @@
+[
+  {
+    "state": "BS_1_IDLE",
+    "callbacks": {
+      "bsstand_init": [
+        "src/core2/bs/stand.c"
+      ],
+      "bsstand_update": [
+        "src/core2/bs/stand.c"
+      ],
+      "bsstand_end": [
+        "src/core2/bs/stand.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2_WALK_SLOW",
+    "callbacks": {
+      "bswalk_slow_init": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_slow_upate": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3_WALK",
+    "callbacks": {
+      "bswalk_init": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_update": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4_WALK_FAST",
+    "callbacks": {
+      "bswalk_fast_init": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_fast_update": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_fast_end": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_5_JUMP",
+    "callbacks": {
+      "bsjump_init": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_update": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_end": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6_CLAW",
+    "callbacks": {
+      "bsclaw_init": [
+        "src/core2/bs/claw.c"
+      ],
+      "bsclaw_update": [
+        "src/core2/bs/claw.c"
+      ],
+      "bsclaw_end": [
+        "src/core2/bs/claw.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7_CROUCH",
+    "callbacks": {
+      "bscrouch_init": [
+        "src/core2/bs/crouch.c"
+      ],
+      "bscrouch_update": [
+        "src/core2/bs/crouch.c"
+      ],
+      "bscrouch_end": [
+        "src/core2/bs/crouch.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8_BTROT_JUMP",
+    "callbacks": {
+      "bsbtrot_jump_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_jump_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_jump_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_C_SKID",
+    "callbacks": {
+      "bsturn_init": [
+        "src/core2/bs/turn.c"
+      ],
+      "bsturn_update": [
+        "src/core2/bs/turn.c"
+      ],
+      "bsturn_end": [
+        "src/core2/bs/turn.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_D_TIMEOUT_TRANSFORMATION",
+    "callbacks": {
+      "timeout_transformation_init": [
+        "src/core2/bs/timeout.c"
+      ],
+      "timeout_transformation_update": [
+        "src/core2/bs/timeout.c"
+      ],
+      "timeout_transformation_end": [
+        "src/core2/bs/timeout.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_E_OW",
+    "callbacks": {
+      "bsow_init": [
+        "src/core2/bs/ow.c"
+      ],
+      "bsow_update": [
+        "src/core2/bs/ow.c"
+      ],
+      "bsow_end": [
+        "src/core2/bs/ow.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_F_BBUSTER",
+    "callbacks": {
+      "bsbbuster_init": [
+        "src/core2/bs/bbuster.c"
+      ],
+      "bsbbuster_update": [
+        "src/core2/bs/bbuster.c"
+      ],
+      "bsbbuster_end": [
+        "src/core2/bs/bbuster.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_10_BFLAP",
+    "callbacks": {
+      "bsbflap_init": [
+        "src/core2/bs/bFlap.c"
+      ],
+      "bsbflap_update": [
+        "src/core2/bs/bFlap.c"
+      ],
+      "bsbflap_end": [
+        "src/core2/bs/bFlap.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_11_BPECK",
+    "callbacks": {
+      "bsbpeck_init": [
+        "src/core2/bs/bPeck.c"
+      ],
+      "bsbpeck_update": [
+        "src/core2/bs/bPeck.c"
+      ],
+      "bsbpeck_end": [
+        "src/core2/bs/bPeck.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_12_BFLIP",
+    "callbacks": {
+      "bsbflip_init": [
+        "src/core2/bs/bFlip.c"
+      ],
+      "bsbflip_update": [
+        "src/core2/bs/bFlip.c"
+      ],
+      "bsbflip_end": [
+        "src/core2/bs/bFlip.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_13_BBARGE",
+    "callbacks": {
+      "bsbarge_init": [
+        "src/core2/bs/bBarge.c"
+      ],
+      "bsbarge_update": [
+        "src/core2/bs/bBarge.c"
+      ],
+      "bsbarge_end": [
+        "src/core2/bs/bBarge.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_14_BTROT_ENTER",
+    "callbacks": {
+      "bsbtrot_enter_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_enter_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_enter_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_15_BTROT_IDLE",
+    "callbacks": {
+      "bsbtrot_stand_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_stand_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_stand_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_16_BTROT_WALK",
+    "callbacks": {
+      "bsbtrot_walk_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_walk_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_walk_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_17_BTROT_EXIT",
+    "callbacks": {
+      "bsbtrot_exit_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_exit_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_exit_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_18_FLY_KNOCKBACK",
+    "callbacks": {
+      "bsbfly_knockback_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_knockback_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_knockback_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_1A_WONDERWING_ENTER",
+    "callbacks": {
+      "bsbwhirl_enter_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_enter_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_enter_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_1B_WONDERWING_IDLE",
+    "callbacks": {
+      "bsbwhirl_stand_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_stand_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_stand_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_1C_WONDERWING_WALK",
+    "callbacks": {
+      "bsbwhirl_walk_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_walk_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_walk_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_1D_WONDERWING_JUMP",
+    "callbacks": {
+      "bsbwhirl_jump_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_jump_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_jump_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_1E_WONDERWING_EXIT",
+    "callbacks": {
+      "bsbwhirl_exit_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_exit_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_exit_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9_EGG_HEAD",
+    "callbacks": {
+      "bsegghead_init": [
+        "src/core2/bs/bEggHead.c"
+      ],
+      "bsegghead_update": [
+        "src/core2/bs/bEggHead.c"
+      ],
+      "bsegghead_end": [
+        "src/core2/bs/bEggHead.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A_EGG_ASS",
+    "callbacks": {
+      "bseggass_init": [
+        "src/core2/bs/bEggAss.c"
+      ],
+      "bseggass_update": [
+        "src/core2/bs/bEggAss.c"
+      ],
+      "bseggass_end": [
+        "src/core2/bs/bEggAss.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_1F_WALK_CREEP",
+    "callbacks": {
+      "bswalk_creep_init": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_creep_update": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_20_LANDING",
+    "callbacks": {
+      "bsstand_landing_init": [
+        "src/core2/bs/stand.c"
+      ],
+      "bsstand_landing_update": [
+        "src/core2/bs/stand.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_21_BSHOCK_CHARGE",
+    "callbacks": {
+      "bsbshock_charge_init": [
+        "src/core2/bs/bShock.c"
+      ],
+      "bsbshock_charge_update": [
+        "src/core2/bs/bShock.c"
+      ],
+      "bsbshock_charge_end": [
+        "src/core2/bs/bShock.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_22_BSHOCK_JUMP",
+    "callbacks": {
+      "bsbshock_init": [
+        "src/core2/bs/bShock.c"
+      ],
+      "bsbshock_update": [
+        "src/core2/bs/bShock.c"
+      ],
+      "bsbshock_end": [
+        "src/core2/bs/bShock.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_23_FLY_ENTER",
+    "callbacks": {
+      "bsbfly_enter_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_enter_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_enter_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A505C": [
+        "src/core2/bs/bFly.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_24_FLY",
+    "callbacks": {
+      "bsbfly_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A505C": [
+        "src/core2/bs/bFly.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_25_LONGLEG_ENTER",
+    "callbacks": {
+      "bsblongleg_enter_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_enter_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_enter_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_26_LONGLEG_IDLE",
+    "callbacks": {
+      "bsblongleg_stand_enter": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_stand_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_stand_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_27_LONGLEG_WALK",
+    "callbacks": {
+      "bsblongleg_walk_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_walk_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_walk_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_28_LONGLEG_JUMP",
+    "callbacks": {
+      "bsblongleg_jump_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_jump_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_jump_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_29_LONGLEG_EXIT",
+    "callbacks": {
+      "bsblongleg_exit_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_exit_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_exit_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2A_BOMB",
+    "callbacks": {
+      "bsbfly_bomb_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_bomb_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_bomb_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A505C": [
+        "src/core2/bs/bFly.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2B_DIVE_IDLE",
+    "callbacks": {
+      "bsbdive_idle_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbdive_idle_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbdive_idle_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2C_DIVE_B",
+    "callbacks": {
+      "bsbdiveb_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbdiveb_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbdiveb_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2D_SWIM_IDLE",
+    "callbacks": {
+      "bsswim_idle_init": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_idle_update": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_idle_end": [
+        "src/core2/bs/swim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2E_SWIM",
+    "callbacks": {
+      "bsswim_swim_init": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_swim_update": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_swim_end": [
+        "src/core2/bs/swim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_2F_FALL",
+    "callbacks": {
+      "bsjump_fall_init": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_fall_update": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_fall_end": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_30_DIVE_ENTER",
+    "callbacks": {
+      "bsSwim_dive_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsSwim_dive_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsSwim_dive_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_31_ROLL",
+    "callbacks": {
+      "bstwirl_init": [
+        "src/core2/bs/twirl.c"
+      ],
+      "bstwirl_update": [
+        "src/core2/bs/twirl.c"
+      ],
+      "bstwirl_end": [
+        "src/core2/bs/twirl.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_32_SLIDE",
+    "callbacks": {
+      "bsslide_init": [
+        "src/core2/bs/slide.c"
+      ],
+      "bsslide_update": [
+        "src/core2/bs/slide.c"
+      ],
+      "bsslide_end": [
+        "src/core2/bs/slide.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_33_WASHY_UNKNOWN",
+    "callbacks": {
+      "bswashy_init": [
+        "src/core2/bs/washy.c"
+      ],
+      "bswashy_update": [
+        "src/core2/bs/washy.c"
+      ],
+      "bswashy_end": [
+        "src/core2/bs/washy.c"
+      ],
+      "func_802B9D00": [
+        "src/core2/bs/washy.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_34_JIG_NOTEDOOR",
+    "callbacks": {
+      "bsjig_notedoor_init": [
+        "src/core2/bs/jig.c"
+      ],
+      "bsjig_notedoor_update": [
+        "src/core2/bs/jig.c"
+      ],
+      "bsjig_notedoor_end": [
+        "src/core2/bs/jig.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_35_ANT_IDLE",
+    "callbacks": {
+      "bsant_idle_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_idle_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_idle_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_36_ANT_WALK",
+    "callbacks": {
+      "bsant_walk_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_walk_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_walk_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_37_ANT_WALK",
+    "callbacks": {
+      "bsant_jump_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_jump_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_jump_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_39_DIVE_A",
+    "callbacks": {
+      "bsswim_divea_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsswim_divea_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsswim_divea_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3A_CARRY_IDLE",
+    "callbacks": {
+      "bscarry_idle_init": [
+        "src/core2/bs/carry.c"
+      ],
+      "bscarry_idle_update": [
+        "src/core2/bs/carry.c"
+      ],
+      "bscarry_idle_end": [
+        "src/core2/bs/carry.c"
+      ],
+      "bscarry_interrupt": [
+        "src/core2/bs/carry.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3B_CARRY_WALK",
+    "callbacks": {
+      "bscarry_walk_init": [
+        "src/core2/bs/carry.c"
+      ],
+      "bscarry_walk_update": [
+        "src/core2/bs/carry.c"
+      ],
+      "bscarry_walk_end": [
+        "src/core2/bs/carry.c"
+      ],
+      "bscarry_interrupt": [
+        "src/core2/bs/carry.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3C_TALK",
+    "callbacks": {
+      "bstalk_init": [
+        "src/core2/bs/talk.c"
+      ],
+      "bstalk_update": [
+        "src/core2/bs/talk.c"
+      ],
+      "bstalk_end": [
+        "src/core2/bs/talk.c"
+      ],
+      "bstalk_interrupt": [
+        "src/core2/bs/talk.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3D_FALL_TUMBLING",
+    "callbacks": {
+      "bsjump_tumble_init": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_tumble_update": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_tumble_end": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_38_ANT_FALL",
+    "callbacks": {
+      "bsant_fall_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_fall_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_fall_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3E_ANT_OW",
+    "callbacks": {
+      "bsant_ow_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_ow_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_ow_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_3F_UNKNOWN",
+    "callbacks": {
+      "func_802B1BF4": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_802B1CF8": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_802B1DA4": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_40_PUMPKIN_FLUSH",
+    "callbacks": {
+      "bspumpkin_flush_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_flush_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_flush_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_41_DIE",
+    "callbacks": {
+      "bsdie_init": [
+        "src/core2/bs/die.c"
+      ],
+      "bsdie_update": [
+        "src/core2/bs/die.c"
+      ],
+      "bsdie_end": [
+        "src/core2/bs/die.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_42_DINGPOT",
+    "callbacks": {
+      "bsfly_dingpotLaunch_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsfly_dingpotLaunch_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsfly_dingpotLaunch_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_43_ANT_DIE",
+    "callbacks": {
+      "bsant_die_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_die_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_die_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_44_JIG_JIGGY",
+    "callbacks": {
+      "bsjig_jiggy_init": [
+        "src/core2/bs/jig.c"
+      ],
+      "bsjig_jiggy_update": [
+        "src/core2/bs/jig.c"
+      ],
+      "bsjig_jiggy_end": [
+        "src/core2/bs/jig.c"
+      ],
+      "bsjig_jiggy_interrupt": [
+        "src/core2/bs/jig.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_45_BTROT_SLIDE",
+    "callbacks": {
+      "bsbtrot_slide_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_slide_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_slide_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_46_UNKNOWN",
+    "callbacks": {
+      "func_802A2098": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802A2130": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802A2054": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_48_PUMPKIN_IDLE",
+    "callbacks": {
+      "bspumpkin_idle_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_idle_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_idle_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_49_PUMPKIN_WALK",
+    "callbacks": {
+      "bspumpkin_walk_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_walk_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_walk_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4A_PUMPKIN_JUMP",
+    "callbacks": {
+      "bspumpkin_jump_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_jump_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_jump_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4B_PUMPKIN_FALL",
+    "callbacks": {
+      "bspumpkin_fall_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_fall_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_fall_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4C_LANDING_IN_WATER",
+    "callbacks": {
+      "bsbswim_landingInWater_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_landingInWater_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_landingInWater_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4D_PUMPKIN_OW",
+    "callbacks": {
+      "__bspumpkin_ow_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "__bspumpkin_ow_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "__bspumpkin_ow_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4E_PUMPKIN_DIE",
+    "callbacks": {
+      "bspumpkin_die_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_die_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_die_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_4F_CLIMB_IDLE",
+    "callbacks": {
+      "bsclimb_idle_init": [
+        "src/core2/bs/climb.c"
+      ],
+      "bsclimb_idle_update": [
+        "src/core2/bs/climb.c"
+      ],
+      "bsclimb_idle_end": [
+        "src/core2/bs/climb.c"
+      ],
+      "func_802ABD60": [
+        "src/core2/bs/climb.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_50_CLIMB_MOVE",
+    "callbacks": {
+      "bsclimb_move_init": [
+        "src/core2/bs/climb.c"
+      ],
+      "bsclimb_move_update": [
+        "src/core2/bs/climb.c"
+      ],
+      "bsclimb_move_end": [
+        "src/core2/bs/climb.c"
+      ],
+      "func_802ABD60": [
+        "src/core2/bs/climb.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_51_CLIMB_EXIT",
+    "callbacks": {
+      "bsjump_climbExit_init": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_climbExit_update": [
+        "src/core2/bs/jump.c"
+      ],
+      "bsjump_climbExit_end": [
+        "src/core2/bs/jump.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_52_SURF",
+    "callbacks": {
+      "bssurf_init": [
+        "src/core2/bs/surf.c"
+      ],
+      "bssurf_update": [
+        "src/core2/bs/surf.c"
+      ],
+      "bssurf_end": [
+        "src/core2/bs/surf.c"
+      ],
+      "func_802B60D8": [
+        "src/core2/bs/surf.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_53_TIMEOUT_BANJO",
+    "callbacks": {
+      "timeout_banjo_init": [
+        "src/core2/bs/timeout.c"
+      ],
+      "timeout_banjo_update": [
+        "src/core2/bs/timeout.c"
+      ],
+      "timeout_banjo_end": [
+        "src/core2/bs/timeout.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_55_LONGLEG_SLIDE",
+    "callbacks": {
+      "bsblongleg_slide_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_slide_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_slide_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_56_RECOIL",
+    "callbacks": {
+      "rebound_init": [
+        "src/core2/bs/rebound.c"
+      ],
+      "rebound_update": [
+        "src/core2/bs/rebound.c"
+      ],
+      "rebound_end": [
+        "src/core2/bs/rebound.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_57_BOMB_END",
+    "callbacks": {
+      "bsbfly_beakbombend_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_beakbombend_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_beakbombend_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A505C": [
+        "src/core2/bs/bFly.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_58_BEAKBOMB_CRASH",
+    "callbacks": {
+      "bsbfly_beakbomb_crash_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A48B4": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A4A40": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_59_BFLY_UNK59",
+    "callbacks": {
+      "func_802A4CD0": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A4CF0": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A4D10": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A505C": [
+        "src/core2/bs/bFly.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_54_SWIM_DIE",
+    "callbacks": {
+      "bsbswim_die_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_die_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_die_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_5B_CARRY_THROW",
+    "callbacks": {
+      "bsthrow_init": [
+        "src/core2/bs/throw.c"
+      ],
+      "bsthrow_update": [
+        "src/core2/bs/throw.c"
+      ],
+      "bsthrow_end": [
+        "src/core2/bs/throw.c"
+      ],
+      "bsthrow_interrupt": [
+        "src/core2/bs/throw.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_5E_CROC_IDLE",
+    "callbacks": {
+      "bscroc_idle_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_idle_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_idle_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_5F_CROC_WALK",
+    "callbacks": {
+      "bscroc_walk_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_walk_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_walk_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_60_CROC_JUMP",
+    "callbacks": {
+      "bscroc_jump_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_jump_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_jump_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_61_CROC_FALL",
+    "callbacks": {
+      "bscroc_fall_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_fall_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_fall_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_62_LONGLEG_LOCKED",
+    "callbacks": {
+      "bsblongleg_locked_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_locked_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_locked_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_63_CROC_OW",
+    "callbacks": {
+      "bscroc_ow_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_ow_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_ow_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_64_CROC_DIE",
+    "callbacks": {
+      "bscroc_die_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_die_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_die_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_67_WALRUS_IDLE",
+    "callbacks": {
+      "bswalrus_idle_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_idle_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_idle_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_68_WALRUS_WALK",
+    "callbacks": {
+      "bswalrus_walk_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_walk_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_walk_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_69_WALRUS_JUMP",
+    "callbacks": {
+      "bswalrus_jump_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_jump_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_jump_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6A_WALRUS_FALL",
+    "callbacks": {
+      "bswalrus_fall_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_fall_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_fall_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6B_BEE_LOCKED",
+    "callbacks": {
+      "bsbee_locked_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbee_locked_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbee_locked_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6C_WALRUS_OW",
+    "callbacks": {
+      "bswalrus_ow_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_ow_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_ow_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6D_WALRUS_DIE",
+    "callbacks": {
+      "bswalrus_die_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_die_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_die_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6E_CROC_BITE",
+    "callbacks": {
+      "bscroc_bite_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_bite_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_bite_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_6F_CROC_EAT_BAD",
+    "callbacks": {
+      "bscroc_eat_bad_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_eat_bad_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_eat_bad_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_70_CROC_EAT_GOOD",
+    "callbacks": {
+      "bscroc_eat_good_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_eat_good_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_eat_good_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_71_BTROT_FALL",
+    "callbacks": {
+      "bsbtrot_fall_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_fall_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_fall_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_72_SPLAT",
+    "callbacks": {
+      "bssplat_init": [
+        "src/core2/bs/splat.c"
+      ],
+      "bssplat_update": [
+        "src/core2/bs/splat.c"
+      ],
+      "bssplat_end": [
+        "src/core2/bs/splat.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_73_UNKNOWN",
+    "callbacks": {
+      "bsrest_bs73unknown_init": [
+        "src/core2/bs/rest.c"
+      ],
+      "bsrest_bs73unknown_update": [
+        "src/core2/bs/rest.c"
+      ],
+      "bsrest_bs73unknown_end": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_74_UNKNOWN",
+    "callbacks": {
+      "bsrest_bs74unknown_init": [
+        "src/core2/bs/rest.c"
+      ],
+      "bsrest_bs74unknown_update": [
+        "src/core2/bs/rest.c"
+      ],
+      "bsrest_bs74unknown_end": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_75_UNKNOWN",
+    "callbacks": {
+      "bsrest_bs75unknown_init": [
+        "src/core2/bs/rest.c"
+      ],
+      "bsrest_bs75unknown_update": [
+        "src/core2/bs/rest.c"
+      ],
+      "bsrest_bs75unknown_end": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_76_BFLY_LOCKED",
+    "callbacks": {
+      "bsbfly_locked_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_locked_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_locked_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_77_SWIM_LOOKAT_DRONE",
+    "callbacks": {
+      "bsswim_lookat_init": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_lookat_update": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_lookat_end": [
+        "src/core2/bs/swim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_78_DIVE_LOOKAT_DRONE",
+    "callbacks": {
+      "bsbswim_lookat_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_lookat_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_lookat_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_79_BTROT_LOCKED",
+    "callbacks": {
+      "bsbtrot_locked_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_locked_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_locked_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7A_WALK_MUD",
+    "callbacks": {
+      "bswalk_mud_init": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_mud_update": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7B_BTROT_OW",
+    "callbacks": {
+      "bsbtrot_ow_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_ow_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_ow_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7C_SLED",
+    "callbacks": {
+      "bssled_init": [
+        "src/core2/bs/sled.c"
+      ],
+      "bssled_update": [
+        "src/core2/bs/sled.c"
+      ],
+      "bssled_end": [
+        "src/core2/bs/sled.c"
+      ],
+      "bssled_interrupt": [
+        "src/core2/bs/sled.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7D_WALRUS_SLED",
+    "callbacks": {
+      "bswalrus_sled_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sled_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sled_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B98C0": [
+        "src/core2/bs/walrus.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7E_WALRUS_SLED",
+    "callbacks": {
+      "bswalrus_sled_jump_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sled_jump_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sled_jump_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B98C0": [
+        "src/core2/bs/walrus.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_7F_DIVE_OW",
+    "callbacks": {
+      "bsbswim_ow_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_ow_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_ow_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_80_WALRUS_SLED_LOSE",
+    "callbacks": {
+      "bswalrus_timeout_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_timeout_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_timeout_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_81_WALRUS_SLED_LOCKED",
+    "callbacks": {
+      "bswalrus_sledlocked_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sledlocked_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sledlocked_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B98C0": [
+        "src/core2/bs/walrus.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_82_WALRUS_SLED_LOSE_IN_AIR",
+    "callbacks": {
+      "bswalrus_sledloseinair_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sledloseinair_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sledloseinair_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_802B98C0": [
+        "src/core2/bs/walrus.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_85_BEE_IDLE",
+    "callbacks": {
+      "bsbeemain_idle_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_idle_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_idle_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_86_BEE_WALK",
+    "callbacks": {
+      "bsbeemain_walk_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_walk_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_walk_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_87_BEE_JUMP",
+    "callbacks": {
+      "bsbeemain_jump_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_jump_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_jump_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_88_BEE_FALL",
+    "callbacks": {
+      "bsbeemain_fall_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_fall_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_fall_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_89_BEE_OW",
+    "callbacks": {
+      "bsbeemain_ow_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_ow_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_ow_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8A_BEE_DIE",
+    "callbacks": {
+      "bsbeemain_die_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_die_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_die_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8B_UNKNOWN",
+    "callbacks": {
+      "bsbeefly_bs8Bunknown_init": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "bsbeefly_bs8Bunknown_update": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "bsbeefly_bs8Bunknown_end": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8C_BEE_FLY",
+    "callbacks": {
+      "bsbeefly_enter": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "bsbeefly_update": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "bsbeefly_end": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8D_CROC_LOCKED",
+    "callbacks": {
+      "bscroc_locked_enter": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_locked_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_locked_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8E_ANT_LOCKED",
+    "callbacks": {
+      "bsant_locked_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_locked_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_locked_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_8F_PUMPKIN_LOCKED",
+    "callbacks": {
+      "bspumpkin_locked_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_locked_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_locked_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_802B5350": [
+        "src/core2/bs/stand.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_91_FLY_OW",
+    "callbacks": {
+      "bsbfly_ow_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_ow_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_ow_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "func_802A505C": [
+        "src/core2/bs/bFly.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_92_ANT_DRONE",
+    "callbacks": {
+      "bsant_drone_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_drone_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_drone_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_93_PUMPKIN_DRONE",
+    "callbacks": {
+      "bspumpkin_drone_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_drone_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_drone_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_94_CROC_DRONE",
+    "callbacks": {
+      "bscroc_drone_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_drone_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_drone_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_95_WALRUS_DRONE",
+    "callbacks": {
+      "bswalrus_drone_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_drone_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_drone_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_96_SWIM_DRONE",
+    "callbacks": {
+      "bsswim_drone_init": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_drone_update": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsswim_drone_end": [
+        "src/core2/bs/swim.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_97_DIVE_DRONE",
+    "callbacks": {
+      "bsbswim_drone_init": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_drone_update": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsbswim_drone_end": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_98_WALK_DRONE",
+    "callbacks": {
+      "bswalk_drone_init": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_drone_update": [
+        "src/core2/bs/walk.c"
+      ],
+      "bswalk_drone_end": [
+        "src/core2/bs/walk.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_99_BFLY_DRONE",
+    "callbacks": {
+      "bsbfly_drone_init": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_drone_update": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbfly_drone_end": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9A_BTROT_DRONE",
+    "callbacks": {
+      "bsbtrot_drone_init": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_drone_update": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsbtrot_drone_end": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9B_LONGLEG_DRONE",
+    "callbacks": {
+      "bsblongleg_drone_init": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_drone_update": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsblongleg_drone_end": [
+        "src/core2/bs/bLongLeg.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9C_WALRUS_SLED_DRONE",
+    "callbacks": {
+      "bswalrus_sled_drone_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sled_drone_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_sled_drone_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9D_BEE_DRONE",
+    "callbacks": {
+      "bsbee_drone_init": [
+        "src/core2/bs/bee.c"
+      ],
+      "bsbee_drone_update": [
+        "src/core2/bs/bee.c"
+      ],
+      "bsbee_drone_end": [
+        "src/core2/bs/bee.c"
+      ],
+      "bsdrone_interrupt": [
+        "src/core2/bs/drone.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9E_CLIMB_LOCKED",
+    "callbacks": {
+      "bsclimb_locked_init": [
+        "src/core2/bs/climb.c"
+      ],
+      "bsclimb_locked_update": [
+        "src/core2/bs/climb.c"
+      ],
+      "bsclimb_locked_end": [
+        "src/core2/bs/climb.c"
+      ],
+      "func_802ABD60": [
+        "src/core2/bs/climb.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_9F_ANT_BOUNCE",
+    "callbacks": {
+      "bsant_bounce_init": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_bounce_update": [
+        "src/core2/bs/ant.c"
+      ],
+      "bsant_bounce_end": [
+        "src/core2/bs/ant.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A0_ANT_BOUNCE",
+    "callbacks": {
+      "bspumpkin_rebound_init": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_rebound_update": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "bspumpkin_rebound_end": [
+        "src/core2/bs/pumpkin.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A1_CROC_BOUNCE",
+    "callbacks": {
+      "bscroc_bounce_init": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_bounce_update": [
+        "src/core2/bs/croc.c"
+      ],
+      "bscroc_bounce_end": [
+        "src/core2/bs/croc.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A2_WALRUS_BOUNCE",
+    "callbacks": {
+      "bswalrus_bounce_init": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_bounce_update": [
+        "src/core2/bs/walrus.c"
+      ],
+      "bswalrus_bounce_end": [
+        "src/core2/bs/walrus.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A3_BEE_BOUNCE",
+    "callbacks": {
+      "bsbeemain_bounce_init": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_bounce_update": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "bsbeemain_bounce_end": [
+        "src/core2/bs/beeMain.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A4_WONDERWING_DRONE",
+    "callbacks": {
+      "bsbwhirl_drone_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_drone_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_drone_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  },
+  {
+    "state": "BS_A5_WONDERWING_UNKA5",
+    "callbacks": {
+      "bsbwhirl_bsA5unknown_init": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_bsA5unknown_update": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "bsbwhirl_bsA5unknown_end": [
+        "src/core2/bs/bWhirl.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    },
+    "portable_runtime": "original init/update/end callbacks compiled; host adapters partial; original interrupt callback compiled"
+  }
+]

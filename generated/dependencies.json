@@ -1,0 +1,7365 @@
+[
+  {
+    "file": "src/core2/bs/ant.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_transform": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B3A50": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EAAC": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EB88": [
+        "src/core2/code_85800.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bBarge.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isFalse": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isLessThan": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isZero": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80292864": [
+        "src/core2/code_B850.c"
+      ],
+      "func_8029AE74": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8030E560": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E760": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8032728C": [
+        "src/core2/code_9E370.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bEggAss.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "bainput_enable": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_poop_egg": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "commonParticle_new": [
+        "src/core2/commonParticle.c"
+      ],
+      "func_802ADCD4": [
+        "src/core2/bs/crouch.c"
+      ],
+      "func_8030E760": [
+        "src/core2/code_85800.c"
+      ],
+      "func_80346C10": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_dec": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_empty": [
+        "src/core2/code_BEF20.c"
+      ],
+      "ml_min_w": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesAssVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bEggHead.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "bainput_enable": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_shoot_egg": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "commonParticle_new": [
+        "src/core2/commonParticle.c"
+      ],
+      "func_802ADCD4": [
+        "src/core2/bs/crouch.c"
+      ],
+      "func_8030E760": [
+        "src/core2/code_85800.c"
+      ],
+      "func_80346C10": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_dec": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_empty": [
+        "src/core2/code_BEF20.c"
+      ],
+      "ml_min_w": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bFlap.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "bafalldamage_set_state": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "bafalldamage_start": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "bainput_should_beak_bust": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isZero": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_8030DD90": [
+        "src/core2/code_85800.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibilityAndTimer": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "sfxSource_func_8030E2C4": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxSource_setunk43_7ByIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxSource_triggerCallbackByIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_createSfxsourceAndReturnIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_freeSfxsourceByIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_playSfxAtVolume": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_setSampleRate": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_setSfxId": [
+        "src/core2/code_85800.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bFlip.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_getPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "bainput_should_beak_bust": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C9C0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030E4E4": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E760": [
+        "src/core2/code_85800.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_clear": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_rotateTimed": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bFly.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_setYDisplacement": [
+        "src/core2/ba/model.c"
+      ],
+      "baMotor_80250D94": [
+        "src/core1/bamotor.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loop": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceStartingAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baflap_activate": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_add": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_getCount": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_reset": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_update": [
+        "src/core2/ba/flap.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_should_beak_bust": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_peck": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299D2C": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299E6C": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299E90": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_playOwSfx": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getX": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getY": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "can_beak_bomb": [
+        "src/core2/playerutils.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_8029151C": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80292900": [
+        "src/core2/code_B850.c"
+      ],
+      "func_802929F8": [
+        "src/core2/code_B850.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029445C": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294480": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_802944D0": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294530": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029463C": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294684": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_802946F0": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80294A64": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CB84": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CCC4": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802BB3DC": [
+        "src/core2/code_34310.c"
+      ],
+      "func_802D8BE4": [
+        "src/core2/code_51950.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E6D4": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EBC8": [
+        "src/core2/code_85800.c"
+      ],
+      "func_80346C10": [
+        "src/core2/code_BEF20.c"
+      ],
+      "func_80354030": [
+        "src/core2/code_CD0A0.c"
+      ],
+      "func_803541C0": [
+        "src/core2/code_CD0A0.c"
+      ],
+      "func_803541CC": [
+        "src/core2/code_CD0A0.c"
+      ],
+      "globalTimer_getTime": [
+        "src/core1/code_0.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "item_dec": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_getCount": [
+        "src/core2/code_BEF20.c"
+      ],
+      "mlAbsF": [
+        "src/core1/ml.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_copy": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_diff": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_normalize": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_scale": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncDynamicCam5_func_802BF590": [
+        "src/core2/nc/dynamicCam5.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "ncbafly_func_802BFE50": [
+        "src/core2/nc/ba/fly.c"
+      ],
+      "ncbafly_func_802BFE74": [
+        "src/core2/nc/ba/fly.c"
+      ],
+      "pitch_get": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_getIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "randf2": [
+        "src/core2/rand.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "sfxsource_playHighPriority": [
+        "src/core2/code_85800.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "viewport_getLookVector": [
+        "src/core1/viewport.c"
+      ],
+      "viewport_getRotation_vec3f": [
+        "src/core1/viewport.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bLongLeg.c",
+    "external_function_references": {
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDirection": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baModel_80292078": [
+        "src/core2/ba/model.c"
+      ],
+      "baModel_setDirection": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299AAC": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_updateClockSfxSource": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_incrementBy": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsbtrot_inSet": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8025801C": [
+        "src/core1/ml.c"
+      ],
+      "func_80294438": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294480": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_80299594": [
+        "src/core2/code_12360.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029C22C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030E04C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E5F4": [
+        "src/core2/code_85800.c"
+      ],
+      "func_803219F4": [
+        "src/core2/code_9A9D0.c"
+      ],
+      "isPlayerInHazard": [
+        "src/core2/hazards.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setWadingBootsVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "pitch_getIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_getY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isSliding": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldSlideTrot": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "sfxSource_func_8030E2C4": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_createSfxsourceAndReturnIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_freeSfxsourceByIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_playHighPriority": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_setSfxId": [
+        "src/core2/code_85800.c"
+      ],
+      "stateTimer_clear": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_get": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_getPrevious": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_isAt": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_isDone": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_set": [
+        "src/core2/statetimer.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bPeck.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDirection": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_8028D638": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_80292048": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "bafalldamage_get_state": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "bafalldamage_set_state": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bShock.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baModel_80292158": [
+        "src/core2/ba/model.c"
+      ],
+      "baModel_80292230": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "bainput_should_beak_bust": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_feathery_flap": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8029C348": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_8030E04C": [
+        "src/core2/code_85800.c"
+      ],
+      "globalTimer_getTime": [
+        "src/core1/code_0.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "playerPosition_addY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "sfxSource_func_8030E2C4": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_createSfxsourceAndReturnIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_freeSfxsourceByIndex": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_playHighPriority": [
+        "src/core2/code_85800.c"
+      ],
+      "sfxsource_setSfxId": [
+        "src/core2/code_85800.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bSwim.c",
+    "external_function_references": {
+      "BOOL": [],
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_setYDisplacement": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "balookat_try_get_position": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_acceleration": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "barebound_get_horizontal_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_set_active": [
+        "src/core2/code_117D0.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_playOwSfx": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_getX": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getY": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_get": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_increment": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isAt": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isGreaterThan": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "floor_getCurrentFloorYPosition": [
+        "src/core2/code_C4B0.c"
+      ],
+      "floor_isCurrentFloorunk59": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80256E24": [
+        "src/core1/ml.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_802906A4": [
+        "src/core2/code_9450.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029494C": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80296560": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B950": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CCC4": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030E4E4": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E760": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EB88": [
+        "src/core2/code_85800.c"
+      ],
+      "func_80346CE8": [
+        "src/core2/code_BEF20.c"
+      ],
+      "globalTimer_getTimeMasked": [
+        "src/core1/code_0.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "level_get": [
+        "src/core2/code_9A740.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlAbsF": [
+        "src/core1/ml.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_horizontal_and_vertical_angles": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "particleEmitter_emitN": [
+        "src/core2/particle.c"
+      ],
+      "particleEmitter_setParticleVelocityRange": [
+        "src/core2/particle.c"
+      ],
+      "pitch_get": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "playerPosition_getY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isInRBB": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "progressDialog_showDialogMaskZero": [
+        "src/core2/progressDialog.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "sqrtf": [],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bTrot.c",
+    "external_function_references": {
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_getIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_setDirection": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isStopped": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_scaleDuration": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isFalse": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_enable": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_peck": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_horizontal_velocity_percentage": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "barebound_802987B4": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_gravity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_horizontal_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_vertical_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_set_active": [
+        "src/core2/code_117D0.c"
+      ],
+      "basfx_80299AAC": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_playOwSfx": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_updateClockSfxSource": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8025801C": [
+        "src/core1/ml.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8028B394": [
+        "src/core2/playerutils.c"
+      ],
+      "func_80294480": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80296560": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029C22C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C3E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CF48": [
+        "src/core2/code_15F20.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_803219F4": [
+        "src/core2/code_9A9D0.c"
+      ],
+      "get_turbo_duration": [
+        "src/core2/code_D9B0.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_hideTurboTrainers": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setTurboTrainersVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "pitch_getIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isOnDangerousGround": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldSlideTrot": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "sfxsource_playHighPriority": [
+        "src/core2/code_85800.c"
+      ],
+      "stateTimer_clear": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_get": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_getPrevious": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_isActive": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_isDone": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_set": [
+        "src/core2/statetimer.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bWhirl.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDirection": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "bainput_enable": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_playJumpSfx": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "coMusicPlayer_playMusic": [
+        "src/core1/musicplayer.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "commonParticle_new": [
+        "src/core2/commonParticle.c"
+      ],
+      "comusic_8025AB44": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025A55C": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025A7DC": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802D8BE4": [
+        "src/core2/code_51950.c"
+      ],
+      "func_80346C10": [
+        "src/core2/code_BEF20.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isSliding": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bbuster.c",
+    "external_function_references": {
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMotor_80250D94": [
+        "src/core1/bamotor.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "bafalldamage_get_damage": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_getState": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "baiFrame_startWithValue": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_80292974": [
+        "src/core2/code_B850.c"
+      ],
+      "func_8029445C": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029AE74": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_802BB3DC": [
+        "src/core2/code_34310.c"
+      ],
+      "func_8030E5F4": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E760": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8032728C": [
+        "src/core2/code_9E370.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_clear": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/bee.c",
+    "external_function_references": {
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bsBeeFly_inSet": [
+        "src/core2/bs/beeFly.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/beeFly.c",
+    "external_function_references": {
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "baModel_setYDisplacement": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "babuzz_release": [
+        "src/core2/babuzz.c"
+      ],
+      "babuzz_reset": [
+        "src/core2/babuzz.c"
+      ],
+      "babuzz_setVolume": [
+        "src/core2/babuzz.c"
+      ],
+      "babuzz_update": [
+        "src/core2/babuzz.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflap_activate": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_add": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_getCount": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_reset": [
+        "src/core2/ba/flap.c"
+      ],
+      "baflap_update": [
+        "src/core2/ba/flap.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getX": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getY": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_802A02C0": [
+        "src/core2/bs/bee.c"
+      ],
+      "func_802A0340": [
+        "src/core2/bs/bee.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_80354030": [
+        "src/core2/code_CD0A0.c"
+      ],
+      "func_803541C0": [
+        "src/core2/code_CD0A0.c"
+      ],
+      "func_803541CC": [
+        "src/core2/code_CD0A0.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ncbafly_func_802BFE50": [
+        "src/core2/nc/ba/fly.c"
+      ],
+      "pitch_get": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_getIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "playerPosition_getY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "randf2": [
+        "src/core2/rand.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/beeMain.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_getTimer": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEndAndDuration": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_transform": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isFalse": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_end": [
+        "src/core2/balookat.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "coMusicPlayer_playMusic": [
+        "src/core1/musicplayer.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8025A2FC": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_8029151C": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029B41C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802A02C0": [
+        "src/core2/bs/bee.c"
+      ],
+      "func_802A0340": [
+        "src/core2/bs/bee.c"
+      ],
+      "func_802B3A50": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EB00": [
+        "src/core2/code_85800.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/carry.c",
+    "external_function_references": {
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_8028D688": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_getCarriedObjectActorId": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "bacarriedobj_spawn": [
+        "src/core2/ba/carriedobj.c"
+      ],
+      "bacarry_getMarker": [
+        "src/core2/ba/carry.c"
+      ],
+      "bacarry_reset_marker": [
+        "src/core2/ba/carry.c"
+      ],
+      "bacarry_set_marker": [
+        "src/core2/ba/carry.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "stateTimer_isDone": [
+        "src/core2/statetimer.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/claw.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802915B8": [
+        "src/core2/code_A600.c"
+      ],
+      "func_802915CC": [
+        "src/core2/code_A600.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8030EB00": [
+        "src/core2/code_85800.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/climb.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setDurationRange": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "bafalldamage_start": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_acceleration": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299D2C": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_getY": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "climb_getBottom": [
+        "src/core2/climb.c"
+      ],
+      "climb_getBottomY": [
+        "src/core2/climb.c"
+      ],
+      "climb_getTopY": [
+        "src/core2/climb.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029825C": [
+        "src/core2/climb.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "mlAbsF": [
+        "src/core1/ml.c"
+      ],
+      "ml_mapAbsRange_f": [
+        "src/core1/ml.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_getPosition": [
+        "src/core2/code_7060.c"
+      ],
+      "randf": [
+        "src/core2/rand.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/croc.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "assetcache_get": [
+        "src/core2/code_B3A80.c"
+      ],
+      "assetcache_release": [
+        "src/core2/code_B3A80.c"
+      ],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_setPostDraw": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopStartingAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEndAndDuration": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_transform": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_updateClockSfxSource": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "coMusicPlayer_playMusic": [
+        "src/core1/musicplayer.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_802589E4": [
+        "src/core1/ml.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8028E9C4": [
+        "src/core2/code_7060.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294974": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029AE48": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C3E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B3A50": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EB00": [
+        "src/core2/code_85800.c"
+      ],
+      "get_turbo_duration": [
+        "src/core2/code_D9B0.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setTurboTrainersVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelRender_draw": [
+        "src/core2/modelRender.c"
+      ],
+      "modelRender_setDepthMode": [
+        "src/core2/modelRender.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_getRotation": [
+        "src/core2/code_7060.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "sfxsource_playHighPriority": [
+        "src/core2/code_85800.c"
+      ],
+      "stateTimer_get": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_getPrevious": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_isAt": [
+        "src/core2/statetimer.c"
+      ],
+      "stateTimer_set": [
+        "src/core2/statetimer.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/crouch.c",
+    "external_function_references": {
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceStartingAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "bainput_should_beak_barge": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_flap_flip": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_poop_egg": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_shoot_egg": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_trot": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_wonderwing": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299AAC": [
+        "src/core2/basfx.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_get": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isNonzero": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isZero": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "can_claw": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8025801C": [
+        "src/core1/ml.c"
+      ],
+      "func_802929F8": [
+        "src/core2/code_B850.c"
+      ],
+      "func_8029932C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_80346C10": [
+        "src/core2/code_BEF20.c"
+      ],
+      "mlAbsF": [
+        "src/core1/ml.c"
+      ],
+      "mlDiffDegF": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isSliding": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "sqrtf": [],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/die.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMotor_80250D94": [
+        "src/core1/bamotor.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299DB8": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299E00": [
+        "src/core2/basfx.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_get": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "floor_getCurrentFloorYPosition": [
+        "src/core2/code_C4B0.c"
+      ],
+      "floor_isCurrentFloorunk59": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8029151C": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80292900": [
+        "src/core2/code_B850.c"
+      ],
+      "func_802929F8": [
+        "src/core2/code_B850.c"
+      ],
+      "func_80294438": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "playerPosition_getY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/drone.c",
+    "external_function_references": {
+      "badrone_get_type": [
+        "src/core2/ba/drone.c"
+      ],
+      "end_func": [],
+      "init_func": [],
+      "tmp": [],
+      "update_func": [],
+      "void": []
+    }
+  },
+  {
+    "file": "src/core2/bs/jig.c",
+    "external_function_references": {
+      "VER_SELECT": [],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isStopped": [
+        "src/core2/ba/anim.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "balookat_end": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "chJigsawDance_setState": [
+        "src/core2/ch/jigsawdance.c"
+      ],
+      "coMusicPlayer_playMusic": [
+        "src/core1/musicplayer.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "fileProgressFlag_get": [
+        "src/core2/code_98CB0.c"
+      ],
+      "func_8025A2FC": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8028F918": [
+        "src/core2/code_7060.c"
+      ],
+      "func_8029151C": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80295C08": [
+        "src/core2/bsmethods.c"
+      ],
+      "func_80296590": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029B41C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030E6D4": [
+        "src/core2/code_85800.c"
+      ],
+      "gcdialog_showDialog": [
+        "src/core2/gc/dialog.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "item_getCount": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_inc": [
+        "src/core2/code_BEF20.c"
+      ],
+      "jiggyscore_total": [
+        "src/core2/jiggyscore.c"
+      ],
+      "levelSpecificFlags_get": [
+        "src/core2/levelspecificflags.c"
+      ],
+      "marker_getActor": [
+        "src/core2/code_9E370.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "sfxsource_playHighPriority": [
+        "src/core2/code_85800.c"
+      ],
+      "transitionToMap": [
+        "src/core2/code_5C870.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/jump.c",
+    "external_function_references": {
+      "ability_hasLearned": [
+        "src/core2/abilityprogress.c"
+      ],
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_setYDisplacement": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loop": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "bafalldamage_get_state": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "bafalldamage_set_state": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "baflag_isFalse": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "bainput_should_beak_bust": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_feathery_flap": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_peck": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299E6C": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_playJumpSfx": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isNonzero": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_isZero": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsclimb_inSet": [
+        "src/core2/bs/climb.c"
+      ],
+      "can_control_jump_height": [
+        "src/core2/playerutils.c"
+      ],
+      "climb_release": [
+        "src/core2/climb.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294438": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029B41C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C348": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C5E8": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CB84": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CCC4": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_8030E6D4": [
+        "src/core2/code_85800.c"
+      ],
+      "pitch_getIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_getY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/ow.c",
+    "external_function_references": {
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_playOwSfx": [
+        "src/core2/basfx.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_802B35DC": [
+        "src/core2/bs/rebound.c"
+      ],
+      "func_802B360C": [
+        "src/core2/bs/rebound.c"
+      ],
+      "func_802B37DC": [
+        "src/core2/bs/rebound.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/pumpkin.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_setScale": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isStopped": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loop": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEndAndDuration": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_transform": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_get": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_increment": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8028FAB0": [
+        "src/core2/code_7060.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_8029656C": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD68": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029AE48": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C984": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B3A50": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EB00": [
+        "src/core2/code_85800.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_copy": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/rebound.c",
+    "external_function_references": {
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baphysics_get_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "barebound_802987B4": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_gravity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_horizontal_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_vertical_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_set_active": [
+        "src/core2/code_117D0.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_8029653C": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80296548": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80296560": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029B56C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802B6FA8": [
+        "src/core2/bs/walk.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_diff_copy": [
+        "src/core1/ml.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_isFallTumbling": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/rest.c",
+    "external_function_references": {
+      "anctrl_getIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isPlayedForwards": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDirection": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isStopped": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "balookat_try_get_position": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getIdleState": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8029BE10": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029BE88": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029BF00": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/sled.c",
+    "external_function_references": {
+      "baMarker_8028D638": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294A8C": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80296554": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "marker_getActor": [
+        "src/core2/code_9E370.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/slide.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299AAC": [
+        "src/core2/basfx.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80258108": [
+        "src/core1/ml.c"
+      ],
+      "func_802589E4": [
+        "src/core1/ml.c"
+      ],
+      "func_80294480": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80352CF4": [
+        "src/core2/code_CBD10.c"
+      ],
+      "level_get": [
+        "src/core2/code_9A740.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_scale": [
+        "src/core1/ml.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isSliding": [
+        "src/core2/playerutils.c"
+      ],
+      "randf": [
+        "src/core2/rand.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/splat.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMotor_80250D94": [
+        "src/core1/bamotor.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "bafalldamage_get_damage": [
+        "src/core2/ba/falldamage.c"
+      ],
+      "baiFrame_start": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80292900": [
+        "src/core2/code_B850.c"
+      ],
+      "func_802929F8": [
+        "src/core2/code_B850.c"
+      ],
+      "func_8029CEB0": [
+        "src/core2/code_15F20.c"
+      ],
+      "func_802BB3DC": [
+        "src/core2/code_34310.c"
+      ],
+      "item_adjustByDiffWithHud": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_getCount": [
+        "src/core2/code_BEF20.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/stand.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_getIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_8028D688": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_getCarriedObjectActorId": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMotor_80250D94": [
+        "src/core1/bamotor.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "bacarriedobj_spawn": [
+        "src/core2/ba/carriedobj.c"
+      ],
+      "bacarry_reset_marker": [
+        "src/core2/ba/carry.c"
+      ],
+      "bacarry_set_marker": [
+        "src/core2/ba/carry.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299BD4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "basfx_80299D2C": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bsStoredState_getTransformation": [
+        "src/core2/bsStoredState.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsclimb_inSet": [
+        "src/core2/bs/climb.c"
+      ],
+      "can_claw": [
+        "src/core2/playerutils.c"
+      ],
+      "climb_release": [
+        "src/core2/climb.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900D8": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isSliding": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "stateTimer_isDone": [
+        "src/core2/statetimer.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/surf.c",
+    "external_function_references": {
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/swim.c",
+    "external_function_references": {
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_getIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baModel_8029223C": [
+        "src/core2/ba/model.c"
+      ],
+      "baModel_80292260": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setDurationRange": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "bainput_setDiveCooldown": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_dive": [
+        "src/core2/bainput.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "balookat_try_get_position": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_terminal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_setZoneMax": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsbswim_inSet": [
+        "src/core2/bs/bSwim.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "can_dive": [
+        "src/core2/playerutils.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "floor_getCurrentFloorYPosition": [
+        "src/core2/code_C4B0.c"
+      ],
+      "floor_isCurrentFloorunk59": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_80294378": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_802944D0": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294524": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294530": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029B950": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C304": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C4E4": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8030EB88": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EC20": [
+        "src/core2/code_85800.c"
+      ],
+      "globalTimer_getTimeMasked": [
+        "src/core1/code_0.c"
+      ],
+      "gsworld_getMap": [
+        "src/core2/gsworld.c"
+      ],
+      "item_getCount": [
+        "src/core2/code_BEF20.c"
+      ],
+      "level_get": [
+        "src/core2/code_9A740.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "particleEmitter_emitN": [
+        "src/core2/particle.c"
+      ],
+      "particleEmitter_setParticleVelocityRange": [
+        "src/core2/particle.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "playerPosition_getY": [
+        "src/core2/playerposition.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "progressDialog_showDialogMaskZero": [
+        "src/core2/progressDialog.c"
+      ],
+      "randf": [
+        "src/core2/rand.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setVelocityBounded": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/talk.c",
+    "external_function_references": {
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029C848": [
+        "src/core2/code_14420.c"
+      ],
+      "get_talk_target_position": [
+        "src/core2/code_D9B0.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/throw.c",
+    "external_function_references": {
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_getCarriedObjectActorId": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "bacarriedobj_spawn": [
+        "src/core2/ba/carriedobj.c"
+      ],
+      "bacarry_getMarker": [
+        "src/core2/ba/carry.c"
+      ],
+      "bacarry_set_marker": [
+        "src/core2/ba/carry.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "get_throw_target_position": [
+        "src/core2/code_D9B0.c"
+      ],
+      "marker_getActor": [
+        "src/core2/code_9E370.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "stateTimer_set": [
+        "src/core2/statetimer.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/timeout.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_openSingleEye": [
+        "src/core2/baeyes.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "comusic_playTrack": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025A58C": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025A904": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_8029B41C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B6F0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C848": [
+        "src/core2/code_14420.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/turn.c",
+    "external_function_references": {
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "func_802927E0": [
+        "src/core2/code_B850.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8030EBC8": [
+        "src/core2/code_85800.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "sqrtf": [],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_set": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/twirl.c",
+    "external_function_references": {
+      "ability_setUsedWithDialog": [
+        "src/core2/abilityprogress.c"
+      ],
+      "anctrl_getAnimTimer": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isAt": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_type": [
+        "src/core2/ba/physics.c"
+      ],
+      "basfx_80299CF4": [
+        "src/core2/basfx.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "func_8029957C": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AE74": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setUpdateState": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/walk.c",
+    "external_function_references": {
+      "anctrl_getAnimPtr": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setTransitionDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "anim_getTimer": [
+        "src/core2/code_2240.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAnimID": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_scaleDuration": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setDurationRange": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setUpdateType": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_held": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "baphysics_get_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_horizontal_velocity_percentage": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getTypeOfJump": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "can_claw": [
+        "src/core2/playerutils.c"
+      ],
+      "can_roll": [
+        "src/core2/playerutils.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8028B394": [
+        "src/core2/playerutils.c"
+      ],
+      "func_8028B4C4": [
+        "src/core2/playerutils.c"
+      ],
+      "func_802927E0": [
+        "src/core2/code_B850.c"
+      ],
+      "func_80299594": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD28": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_map_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "player_inWater": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isOnDangerousGround": [
+        "src/core2/playerutils.c"
+      ],
+      "player_isSliding": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "time_getDelta": [
+        "src/core2/time.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/walrus.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_isStopped": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_reset": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setIndex": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setPlaybackType": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSmoothTransition": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setStart": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_setSubRange": [
+        "src/core2/anctrl.c"
+      ],
+      "anctrl_start": [],
+      "baMarker_collisionOff": [
+        "src/core2/ba/marker.c"
+      ],
+      "baMarker_collisionOn": [
+        "src/core2/ba/marker.c"
+      ],
+      "baModel_80292554": [
+        "src/core2/ba/model.c"
+      ],
+      "baModel_80292578": [
+        "src/core2/ba/model.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isAt": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_loopSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_onceSmooth": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEnd": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setEndAndDuration": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_setVelocityMapRanges": [
+        "src/core2/ba/anim.c"
+      ],
+      "badrone_look": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_transform": [
+        "src/core2/ba/drone.c"
+      ],
+      "baeyes_close": [
+        "src/core2/baeyes.c"
+      ],
+      "baeyes_open": [
+        "src/core2/baeyes.c"
+      ],
+      "baflag_clear": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "bainput_should_look_first_person_camera": [
+        "src/core2/bainput.c"
+      ],
+      "bakey_pressed": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_releaseCount": [
+        "src/core2/bakey.c"
+      ],
+      "bakey_released": [
+        "src/core2/bakey.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_get_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_get_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_is_slower_than": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_reset_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_gravity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_target_yaw": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "barebound_get_gravity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_horizontal_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_get_vertical_velocity": [
+        "src/core2/code_117D0.c"
+      ],
+      "barebound_set_active": [
+        "src/core2/code_117D0.c"
+      ],
+      "bastick_distance": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getAngleRelativeToBanjo": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZone": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_getZonePosition": [
+        "src/core2/bastick.c"
+      ],
+      "bastick_resetZones": [
+        "src/core2/bastick.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getNextState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getPrevState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsdrone_end": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_init": [
+        "src/core2/bs/drone.c"
+      ],
+      "bsdrone_update": [
+        "src/core2/bs/drone.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "comusic_playTrack": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_80257F18": [
+        "src/core1/ml.c"
+      ],
+      "func_8025A2FC": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025A58C": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025A904": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8025AB00": [
+        "src/core1/musicplayer.c"
+      ],
+      "func_8028B254": [
+        "src/core2/playerutils.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802914CC": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80291548": [
+        "src/core2/code_9BD0.c"
+      ],
+      "func_80293D48": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80293D74": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294480": [
+        "src/core2/code_C4B0.c"
+      ],
+      "func_80294980": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80296560": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_80299628": [
+        "src/core2/code_12360.c"
+      ],
+      "func_8029AD68": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029AE48": [
+        "src/core2/code_13A00.c"
+      ],
+      "func_8029B41C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B6F0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C674": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C6D0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029C748": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CA94": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CF48": [
+        "src/core2/code_15F20.c"
+      ],
+      "func_802B3A50": [
+        "src/core2/bs/rest.c"
+      ],
+      "func_802F1EC8": [
+        "src/core2/code_6AEF0.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "func_8030EB00": [
+        "src/core2/code_85800.c"
+      ],
+      "globalTimer_getTimeMasked": [
+        "src/core1/code_0.c"
+      ],
+      "midichannel_incOrDecCounter": [
+        "src/core1/code_CE60.c"
+      ],
+      "mlNormalizeAngle": [
+        "src/core1/ml.c"
+      ],
+      "ml_clamp_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_interpolate_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_max_f": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_dot_product": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_normalize": [
+        "src/core1/ml.c"
+      ],
+      "modelAppendages_setKazooiesFeetAndShoesVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setKazooiesUpperHalfVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "modelAppendages_setSledVisibility": [
+        "src/core2/modelappendages.c"
+      ],
+      "ncbadie_func_802BF2C0": [
+        "src/core2/nc/ba/die.c"
+      ],
+      "particleEmitter_emitN": [
+        "src/core2/particle.c"
+      ],
+      "pitch_setAngVel": [
+        "src/core2/pitch.c"
+      ],
+      "pitch_setIdeal": [
+        "src/core2/pitch.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_shouldFall": [
+        "src/core2/playerutils.c"
+      ],
+      "roll_setAngularVelocity": [
+        "src/core2/roll.c"
+      ],
+      "roll_setIdeal": [
+        "src/core2/roll.c"
+      ],
+      "yaw_applyIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_getIdeal": [
+        "src/core2/yaw.c"
+      ],
+      "yaw_setIdeal": [
+        "src/core2/yaw.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/bs/washy.c",
+    "external_function_references": {
+      "FUNC_8030E624": [],
+      "anctrl_setDuration": [
+        "src/core2/anctrl.c"
+      ],
+      "baanim_getAnimCtrlPtr": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_isStopped": [
+        "src/core2/ba/anim.c"
+      ],
+      "baanim_playForDuration_once": [
+        "src/core2/ba/anim.c"
+      ],
+      "baphysics_set_vertical_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "batimer_decrement": [
+        "src/core2/batimer.c"
+      ],
+      "batimer_set": [
+        "src/core2/batimer.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "code_14420_setUpdateTypes": [
+        "src/core2/code_14420.c"
+      ],
+      "func_802900B4": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_802900FC": [
+        "src/core2/code_90E0.c"
+      ],
+      "func_80296608": [
+        "src/core2/code_EF50.c"
+      ],
+      "func_802BB3DC": [
+        "src/core2/code_34310.c"
+      ],
+      "func_802F9AA8": [
+        "src/core2/code_72B10.c"
+      ],
+      "func_802F9DB8": [
+        "src/core2/code_72B10.c"
+      ],
+      "func_802F9F80": [
+        "src/core2/code_72B10.c"
+      ],
+      "func_802FA060": [
+        "src/core2/code_72B10.c"
+      ],
+      "func_8030E58C": [
+        "src/core2/code_85800.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "randf": [
+        "src/core2/rand.c"
+      ],
+      "wishyWashyFlag_get": [
+        "src/core2/playerutils.c"
+      ]
+    }
+  },
+  {
+    "file": "src/core2/code_EF50.c",
+    "external_function_references": {
+      "actor_spawnWithYaw_s16": [
+        "src/core2/code_9E370.c"
+      ],
+      "baMarker_isCollidable": [
+        "src/core2/ba/marker.c"
+      ],
+      "badrone_802926E8": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_transform": [
+        "src/core2/ba/drone.c"
+      ],
+      "badrone_vanish": [
+        "src/core2/ba/drone.c"
+      ],
+      "baflag_isTrue": [
+        "src/core2/baflag.c"
+      ],
+      "baflag_set": [
+        "src/core2/baflag.c"
+      ],
+      "baiFrame_getState": [
+        "src/core2/ba/iFrame.c"
+      ],
+      "balookat_getState": [
+        "src/core2/balookat.c"
+      ],
+      "baphysics_set_target_horizontal_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "baphysics_set_velocity": [
+        "src/core2/ba/physics.c"
+      ],
+      "bsStoredState_getTransformation": [
+        "src/core2/bsStoredState.c"
+      ],
+      "bs_checkInterrupt": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getIdleState": [
+        "src/core2/code_14420.c"
+      ],
+      "bs_getInterruptType": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_getState": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setInterruptResponse": [
+        "src/core2/code_13780.c"
+      ],
+      "bs_setState": [
+        "src/core2/code_13780.c"
+      ],
+      "bsbfly_inSet": [
+        "src/core2/bs/bFly.c"
+      ],
+      "bsbtrot_inSet": [
+        "src/core2/bs/bTrot.c"
+      ],
+      "bscroc_set_ate_wrong_thing": [
+        "src/core2/bs/croc.c"
+      ],
+      "bsjig_inJiggyJig": [
+        "src/core2/bs/jig.c"
+      ],
+      "bsjig_setJiggyMarkerPtr": [
+        "src/core2/bs/jig.c"
+      ],
+      "chJigsawDance_setState": [
+        "src/core2/ch/jigsawdance.c"
+      ],
+      "codeA960_forceLoadzone": [
+        "src/core2/code_A960.c"
+      ],
+      "func_80256E24": [
+        "src/core1/ml.c"
+      ],
+      "func_802589E4": [
+        "src/core1/ml.c"
+      ],
+      "func_8028ABB8": [
+        "src/core2/playerutils.c"
+      ],
+      "func_80291660": [
+        "src/core2/code_A600.c"
+      ],
+      "func_80294A58": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_80294A64": [
+        "src/core2/code_D9B0.c"
+      ],
+      "func_8029B504": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B890": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029B930": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029BA80": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029BE5C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029BED4": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029BF4C": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CCC4": [
+        "src/core2/code_14420.c"
+      ],
+      "func_8029CDA0": [
+        "src/core2/code_14420.c"
+      ],
+      "func_80330FCC": [
+        "src/core2/code_A5BC0.c"
+      ],
+      "item_dec": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_getCount": [
+        "src/core2/code_BEF20.c"
+      ],
+      "item_set": [
+        "src/core2/code_BEF20.c"
+      ],
+      "ml_vec3f_clear": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_copy": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3f_to_vec3h": [
+        "src/core1/ml.c"
+      ],
+      "ml_vec3w_to_vec3f": [
+        "src/core1/ml.c"
+      ],
+      "playerPosition_get": [
+        "src/core2/playerposition.c"
+      ],
+      "player_getPosition": [
+        "src/core2/code_7060.c"
+      ],
+      "player_getTransformation": [
+        "src/core2/code_7060.c"
+      ],
+      "player_getWaterState": [
+        "src/core2/code_7060.c"
+      ],
+      "player_getYaw": [
+        "src/core2/code_7060.c"
+      ],
+      "player_isStable": [
+        "src/core2/playerutils.c"
+      ],
+      "player_movementGroup": [
+        "src/core2/code_7060.c"
+      ],
+      "yaw_get": [
+        "src/core2/yaw.c"
+      ]
+    }
+  }
+]

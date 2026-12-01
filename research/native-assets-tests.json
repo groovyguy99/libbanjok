@@ -1,0 +1,9 @@
+{
+  "mesh_builds": 2394,
+  "forms": 7,
+  "clips": 114,
+  "phases_per_clip": 3,
+  "maximum_output_vertices": 3093,
+  "textures_byte_equal_to_source": 70,
+  "sound_pcm_hashes_verified": 463
+}

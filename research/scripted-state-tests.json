@@ -1,0 +1,67 @@
+[
+  {
+    "action": 0,
+    "states": [
+      152
+    ],
+    "forms": [
+      1
+    ],
+    "visibility": [
+      1
+    ]
+  },
+  {
+    "action": 1,
+    "states": [
+      152
+    ],
+    "forms": [
+      1
+    ],
+    "visibility": [
+      1
+    ]
+  },
+  {
+    "action": 2,
+    "states": [
+      53,
+      152
+    ],
+    "forms": [
+      1,
+      2
+    ],
+    "visibility": [
+      1
+    ]
+  },
+  {
+    "action": 3,
+    "states": [
+      1,
+      152
+    ],
+    "forms": [
+      1
+    ],
+    "visibility": [
+      0,
+      1
+    ]
+  },
+  {
+    "action": 4,
+    "states": [
+      1,
+      152
+    ],
+    "forms": [
+      1
+    ],
+    "visibility": [
+      1
+    ]
+  }
+]

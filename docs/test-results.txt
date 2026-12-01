@@ -1,0 +1,19 @@
+Build 0.5 verification
+PASS native ground/air/attack chains and resource markers
+PASS swim/dive/surface, flight/bomb/crash, climb/exit, spring, hurt/recoil
+PASS five transformed forms, croc bite and bee flight
+PASS original air depletion/recovery and drowning
+PASS surface normals/sliding/contact drag and original sound parameters/footsteps
+PASS original carry/throw, damage, sled and climb interrupt paths
+PASS scripted go-to/look/transform/vanish/entrance: 360 ticks per scenario
+PASS 771 move/helper source bodies and 307 support bodies verified
+PASS 2,394 native poses, 70 RGBA byte comparisons and 463 PCM hash checks
+PASS Chromium direct-file WebGL/Wasm gameplay and all 114 clip submissions
+PASS native mesh vs independent JS reference; nonzero offline sound and gameplay WebAudio
+PASS browser carry/throw, walrus sled and Mumbo transformation tests
+PASS no JavaScript runtime errors
+PASS independent CMake native C host
+PASS 36,000 randomized ticks with AddressSanitizer/UndefinedBehaviorSanitizer
+LeakSanitizer disabled due to container process inspection limitations
+PASS Windows x64 cross-build and client import linkage; Windows execution NOT tested
+NOT TESTED: original-game frame comparisons or actual SM64 integration

@@ -1,0 +1,26 @@
+{
+  "original_slope_slide": "passed",
+  "slope_alignment": "passed",
+  "dangerous_ground": "passed",
+  "contact_type_drag": "passed",
+  "jump_audio_event_parameters": [
+    [
+      1.0,
+      86.0,
+      0.9678329229354858,
+      25000.0,
+      3.0,
+      0.0
+    ]
+  ],
+  "original_footstep_event_ids": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+  ]
+}

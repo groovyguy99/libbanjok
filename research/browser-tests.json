@@ -1,0 +1,17 @@
+{
+  "browser": "Chromium headless, Linux software WebGL",
+  "checks": [
+    "Idle remains grounded",
+    "Move and stop on foreign geometry",
+    "Jump rises and returns to floor",
+    "Claw animation persists",
+    "Egg attack consumes one egg and persists",
+    "Damage cooldown blocks repeated health loss",
+    "Flight rises above the foreign floor",
+    "Box side blocks movement",
+    "Original clip preview renders",
+    "All 107 animation clips submitted without JavaScript errors",
+    "No browser runtime errors"
+  ],
+  "errors": []
+}

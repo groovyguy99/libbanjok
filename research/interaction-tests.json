@@ -1,0 +1,7 @@
+{
+  "carry_walk_throw_marker": "passed",
+  "original_carry_interrupt": "passed",
+  "original_damage_interrupt": "passed",
+  "original_walrus_sled_interrupt": "passed",
+  "original_climb_interrupt": "passed"
+}

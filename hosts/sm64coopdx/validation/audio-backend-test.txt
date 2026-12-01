@@ -1,0 +1,4 @@
+LibBanjo test 02; SDL 2.30.0; source: 32000 Hz stereo S16
+Trying driver dummy, 1 outputs
+Open default failed: Injected default endpoint failure
+Opened System audio output device using dummy: 48000 Hz, 6 channels, format 0x8120

@@ -1,0 +1,8 @@
+{
+  "original_air_update": "passed",
+  "surface_recovery": "passed",
+  "original_drowning_state": "passed",
+  "full_air_count": 3600,
+  "host_tick_hz": 30,
+  "source_framerate_constant": 60
+}

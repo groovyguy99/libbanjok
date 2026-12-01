@@ -1,0 +1,1205 @@
+{
+  "rom_sha1": "1fe1632098865f639e22c11b9a81ee8f29c75d7a",
+  "asset_table_offset": 24208,
+  "asset_table_entries": 5575,
+  "format": "raw BK assets, not render-ready",
+  "assets": [
+    {
+      "id": 1,
+      "name": "ASSET_1_ANIM_BSCROUCH_ENTER",
+      "filename": "0001_ASSET_1_ANIM_BSCROUCH_ENTER.bin",
+      "size": 2176,
+      "sha256": "e87528e23c123f01ff6c22a4001c557667129831caebbfdf677e7e426c252416",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 2,
+      "name": "ASSET_2_ANIM_BSWALK_CREEP",
+      "filename": "0002_ASSET_2_ANIM_BSWALK_CREEP.bin",
+      "size": 888,
+      "sha256": "45695bf12a3f82d0a2a9aaeac7808d4635f4347fedb11d580ae1e332f49c2082",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 3,
+      "name": "ASSET_3_ANIM_BSWALK",
+      "filename": "0003_ASSET_3_ANIM_BSWALK.bin",
+      "size": 1132,
+      "sha256": "97424fab14fc0328557a4d6eeb07548a47d8a59d21376d4b008f5f602de50b1a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 5,
+      "name": "ASSET_5_ANIM_BSPUNCH",
+      "filename": "0005_ASSET_5_ANIM_BSPUNCH.bin",
+      "size": 6108,
+      "sha256": "9a42f10e0263302f8eae43cd6c060c59b1ebe1b0a8e3a983c2723f0db79132e3",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 7,
+      "name": "ASSET_7_ANIM_BSBTROT_EXIT",
+      "filename": "0007_ASSET_7_ANIM_BSBTROT_EXIT.bin",
+      "size": 3984,
+      "sha256": "301f026f4119577916e7f8805d761b8691e9073cf45fc0a6af2d0592167d3cfa",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 8,
+      "name": "ASSET_8_ANIM_BSJUMP",
+      "filename": "0008_ASSET_8_ANIM_BSJUMP.bin",
+      "size": 1788,
+      "sha256": "b4984d8cfe4aed530a7fb1d62221619b1babac4f79c1697aa85d71ea4847f7e8",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 9,
+      "name": "ASSET_9_ANIM_BSDIE",
+      "filename": "0009_ASSET_9_ANIM_BSDIE.bin",
+      "size": 2252,
+      "sha256": "b409409bed18d598c7f1443fd9719e8b3a3aabb62fe13d34972cdc8b3f27cb91",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 10,
+      "name": "ASSET_A_ANIM_BSCLIMB_MOVE",
+      "filename": "000A_ASSET_A_ANIM_BSCLIMB_MOVE.bin",
+      "size": 808,
+      "sha256": "f47e8460dd63755741f6c6473953605ddc05abd1010974934a70605f799ca666",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 11,
+      "name": "ASSET_B_ANIM_BSWALK_MUD",
+      "filename": "000B_ASSET_B_ANIM_BSWALK_MUD.bin",
+      "size": 1112,
+      "sha256": "714f47fe8642ea1765be7205d3e05acb2881eaf81431330c2347d000a7f8b2df",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 12,
+      "name": "ASSET_C_ANIM_BSWALK_RUN",
+      "filename": "000C_ASSET_C_ANIM_BSWALK_RUN.bin",
+      "size": 948,
+      "sha256": "cf37a93b986be2efe08b86aadf7bf7709331d14237bf8aaad724f7d870d21f23",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 14,
+      "name": "ASSET_E_ANIM_BSTURN",
+      "filename": "000E_ASSET_E_ANIM_BSTURN.bin",
+      "size": 4400,
+      "sha256": "43e1c100023b8396d34539d1317e0942b8cf978469348e4179850b9582e99eb4",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 15,
+      "name": "ASSET_F_ANIM_BSREBOUND",
+      "filename": "000F_ASSET_F_ANIM_BSREBOUND.bin",
+      "size": 2504,
+      "sha256": "a660896fd519b9e483a694fa8ab22115345f6ff9b28c7db219d00e05c0d4f5f2",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 17,
+      "name": "ASSET_11_ANIM_BSWHIRL_WALK",
+      "filename": "0011_ASSET_11_ANIM_BSWHIRL_WALK.bin",
+      "size": 1248,
+      "sha256": "bf73cac47ccaf30b1e024862322e78888051ddc44d8c1a80f4044a3995c272aa",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 21,
+      "name": "ASSET_15_ANIM_BSBTROT_WALK",
+      "filename": "0015_ASSET_15_ANIM_BSBTROT_WALK.bin",
+      "size": 1476,
+      "sha256": "245036f549423ce8777d667a5c5ba75c9080bc13942b99f01b7a535053dd6fa5",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 22,
+      "name": "ASSET_16_ANIM_BSBTROT_ENTER",
+      "filename": "0016_ASSET_16_ANIM_BSBTROT_ENTER.bin",
+      "size": 3516,
+      "sha256": "481893bfa211cf6740834e16956d5e43d3c22ca330a49c07715b4c426efaf869",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 23,
+      "name": "ASSET_17_ANIM_BSBFLAP",
+      "filename": "0017_ASSET_17_ANIM_BSBFLAP.bin",
+      "size": 988,
+      "sha256": "cfe2d2ba1af09a2d3042ffbf83f77739c775bf69dc4df6c0924c2632fc7eb2d6",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 24,
+      "name": "ASSET_18_ANIM_BSBFLAP_ENTER",
+      "filename": "0018_ASSET_18_ANIM_BSBFLAP_ENTER.bin",
+      "size": 1088,
+      "sha256": "dfc329cde8a57ac9e12dd6d988b138db950dd5be70c46004125be27872ea3d02",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 25,
+      "name": "ASSET_19_ANIM_BSBPECK_ENTER",
+      "filename": "0019_ASSET_19_ANIM_BSBPECK_ENTER.bin",
+      "size": 1028,
+      "sha256": "13b6e1eb4dcf47614d355b5fe7e584cbe4df33df94d59f1d8bb354aeff11792e",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 26,
+      "name": "ASSET_1A_ANIM_BSBPECK",
+      "filename": "001A_ASSET_1A_ANIM_BSBPECK.bin",
+      "size": 808,
+      "sha256": "f0efb2dc7df2cc8857417caf2b04f484ed00b5f7b69e2a86e2a721d29157a5cf",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 27,
+      "name": "ASSET_1B_ANIM_BSWHIRL_JUMP",
+      "filename": "001B_ASSET_1B_ANIM_BSWHIRL_JUMP.bin",
+      "size": 2464,
+      "sha256": "5ee8c5085d606c845322e7a94de907620f70809e770248685b64913737d30b32",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 28,
+      "name": "ASSET_1C_ANIM_BSBBARGE",
+      "filename": "001C_ASSET_1C_ANIM_BSBBARGE.bin",
+      "size": 3540,
+      "sha256": "82c1e308d40b3fa24e930a698b2c0030dee8a5786aca844ca1634fb764fc7926",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 29,
+      "name": "ASSET_1D_ANIM_BSBBUSTER",
+      "filename": "001D_ASSET_1D_ANIM_BSBBUSTER.bin",
+      "size": 3444,
+      "sha256": "e185571431cfbf09639aa9d0444bb003cf270e9f7bb77ddb37151a2f51e1c619",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 34,
+      "name": "ASSET_22_ANIM_BSWHIRL_EXIT",
+      "filename": "0022_ASSET_22_ANIM_BSWHIRL_EXIT.bin",
+      "size": 2544,
+      "sha256": "1beed57eb644cdcbf5ba583bc9c83f3f67cd1705dafcc92e3e86beca669fe9ed",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 35,
+      "name": "ASSET_23_ANIM_BSWONDERWING_IDLE",
+      "filename": "0023_ASSET_23_ANIM_BSWONDERWING_IDLE.bin",
+      "size": 2164,
+      "sha256": "acc3c4e8c7f2c27c09d648304f270e85e529f7030b3bc3e8b3783363c6e8a236",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 38,
+      "name": "ASSET_26_ANIM_BSBTROT_IDLE",
+      "filename": "0026_ASSET_26_ANIM_BSBTROT_IDLE.bin",
+      "size": 2520,
+      "sha256": "fbc4bb3b0332dc3ecaa2ecab7b3985769ebd92ff482507084871fffeedc18b83",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 39,
+      "name": "ASSET_27_ANIM_BSBTROR_JUMP",
+      "filename": "0027_ASSET_27_ANIM_BSBTROR_JUMP.bin",
+      "size": 2164,
+      "sha256": "85ee2eec6a55fe9c75a12b7f870b231c2ab2e902112a267ffed45b402227c0b2",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 40,
+      "name": "ASSET_28_ANIM_BSANT_OW",
+      "filename": "0028_ASSET_28_ANIM_BSANT_OW.bin",
+      "size": 3684,
+      "sha256": "f5ed3fa1c88b86ffc16d8af48b0f8ebcc022c06c0b9f83cb0b20d24bd3c77604",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 41,
+      "name": "ASSET_29_ANIM_BSANT_DIE",
+      "filename": "0029_ASSET_29_ANIM_BSANT_DIE.bin",
+      "size": 1572,
+      "sha256": "78bd439d5bae48afe248c501d8d3c76655c25d9e0db9acc4b749a8fa93c6539e",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 42,
+      "name": "ASSET_2A_ANIM_BSEGGHEAD",
+      "filename": "002A_ASSET_2A_ANIM_BSEGGHEAD.bin",
+      "size": 5756,
+      "sha256": "a2d98ca01246c6883719d2f8199cfc07372683e13640a0d9ba5321120e8d62fc",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 43,
+      "name": "ASSET_2B_ANIM_BSEGGASS",
+      "filename": "002B_ASSET_2B_ANIM_BSEGGASS.bin",
+      "size": 4508,
+      "sha256": "cc6fd8044e801c5b5615ec39a72b53e66b5fb352c8bfb45e0c91c86a5ce075f5",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 46,
+      "name": "ASSET_2E_ANIM_BSJIG_JIGGY",
+      "filename": "002E_ASSET_2E_ANIM_BSJIG_JIGGY.bin",
+      "size": 8564,
+      "sha256": "b13a8e7ec9843a421b3be54d9443ced10f1042cf10fb9fe28691e70517630a12",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 56,
+      "name": "ASSET_38_ANIM_BSBFLY",
+      "filename": "0038_ASSET_38_ANIM_BSBFLY.bin",
+      "size": 908,
+      "sha256": "1ebbdee6cd586d97c529b49f334b686dc8d4ec0884646d1d18a955242a1d3093",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 57,
+      "name": "ASSET_39_ANIM_BSSWIM_MOVE",
+      "filename": "0039_ASSET_39_ANIM_BSSWIM_MOVE.bin",
+      "size": 1128,
+      "sha256": "5e7e4106fdbebd32310bd8ab547a30c5bf73595f074a2d191432145300187be1",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 60,
+      "name": "ASSET_3C_ANIM_BSSWIM_DIVE_ENTER",
+      "filename": "003C_ASSET_3C_ANIM_BSSWIM_DIVE_ENTER.bin",
+      "size": 1588,
+      "sha256": "eb7eee176360022d6825c29f16ed71bb1c1bf343ffdbe8f06e61ae9d65dce0eb",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 61,
+      "name": "ASSET_3D_ANIM_BSLONGLEG_JUMP",
+      "filename": "003D_ASSET_3D_ANIM_BSLONGLEG_JUMP.bin",
+      "size": 4044,
+      "sha256": "51d8ff59fc3f861ee40c999d28c9ea1680c3c89dd0324ec3efde1bd292976498",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 62,
+      "name": "ASSET_3E_ANIM_BSBFLY_BEAKBOMB_CRASH",
+      "filename": "003E_ASSET_3E_ANIM_BSBFLY_BEAKBOMB_CRASH.bin",
+      "size": 2216,
+      "sha256": "00f5f7f34d6fe1f3e09f3e01e3ad98c4b95f97322e25b74fd92b58fb8a679de3",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 63,
+      "name": "ASSET_3F_ANIM_BSSWIM_DIVE_MOVE",
+      "filename": "003F_ASSET_3F_ANIM_BSSWIM_DIVE_MOVE.bin",
+      "size": 908,
+      "sha256": "99c06f30c789f792b5201e50ce2a8d4bab26cbf3791b0af5ab6a34b76bc28cc0",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 64,
+      "name": "ASSET_40_ANIM_BSLONGLEG_ENTER_FROM_BTROT",
+      "filename": "0040_ASSET_40_ANIM_BSLONGLEG_ENTER_FROM_BTROT.bin",
+      "size": 1668,
+      "sha256": "5306b4b0ad8e32bb37ea91a7150d8aed3ffac24519a3729378f00db59936cc7b",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 65,
+      "name": "ASSET_41_ANIM_BSLONGLEG_IDLE",
+      "filename": "0041_ASSET_41_ANIM_BSLONGLEG_IDLE.bin",
+      "size": 836,
+      "sha256": "befffdf6e40a36453e125c29d7fca00b85718f9badf1905b05e7f60419d934e8",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 66,
+      "name": "ASSET_42_ANIM_BSLONGLEG_WALK",
+      "filename": "0042_ASSET_42_ANIM_BSLONGLEG_WALK.bin",
+      "size": 1772,
+      "sha256": "aadbcec7e8317b22c954bcdef84fd8e526343dbbfdc629adc76c8d65998766de",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 67,
+      "name": "ASSET_43_ANIM_BSBFLY_BEAKBOMB_START",
+      "filename": "0043_ASSET_43_ANIM_BSBFLY_BEAKBOMB_START.bin",
+      "size": 872,
+      "sha256": "527668c97b71988da1bc364600e867286b6fd138be2917b022bd1d98543257fe",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 68,
+      "name": "ASSET_44_ANIM_BSBTROT_TURBO_WALK",
+      "filename": "0044_ASSET_44_ANIM_BSBTROT_TURBO_WALK.bin",
+      "size": 3912,
+      "sha256": "c76a3c89f9ee324f23b5f13563d1be6b927f6279e85cd64160b29b17d8b4cefc",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 69,
+      "name": "ASSET_45_ANIM_BSBFLY_ENTER",
+      "filename": "0045_ASSET_45_ANIM_BSBFLY_ENTER.bin",
+      "size": 2752,
+      "sha256": "03353870f5265ae03ccebd5d726cd599c7405c91417374f27ebc818f2dd5a5b9",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 72,
+      "name": "ASSET_48_ANIM_BSBSHOCK_CHARGE",
+      "filename": "0048_ASSET_48_ANIM_BSBSHOCK_CHARGE.bin",
+      "size": 5232,
+      "sha256": "14d16b23d53275814578ce03d6c01b0b266e55deffea21bb03b465d844429a02",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 73,
+      "name": "ASSET_49_ANIM_BSBSHOCK_JUMP",
+      "filename": "0049_ASSET_49_ANIM_BSBSHOCK_JUMP.bin",
+      "size": 3484,
+      "sha256": "4caf01eec1dac0c14c93f3fda0a25fba511e93f8caefed5eaa811c2d2a1b504a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 75,
+      "name": "ASSET_4B_ANIM_BSBFLIP_ENTER",
+      "filename": "004B_ASSET_4B_ANIM_BSBFLIP_ENTER.bin",
+      "size": 3920,
+      "sha256": "2516f2f5f5f5f31afbb9fce72c6673e77aa0f2711f2c16b8f57de25aafc4539b",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 76,
+      "name": "ASSET_4C_ANIM_BSBFLIP_HOLD",
+      "filename": "004C_ASSET_4C_ANIM_BSBFLIP_HOLD.bin",
+      "size": 748,
+      "sha256": "3b434130b303e3184f29239fd379d7d2833e5779345849113479af35111e8818",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 77,
+      "name": "ASSET_4D_ANIM_BSOW",
+      "filename": "004D_ASSET_4D_ANIM_BSOW.bin",
+      "size": 1240,
+      "sha256": "3b19cb3734384bac90447037087c51f3a3bd4528fcdc8be6869bd6ab9011f20a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 79,
+      "name": "ASSET_4F_ANIM_BSTWIRL",
+      "filename": "004F_ASSET_4F_ANIM_BSTWIRL.bin",
+      "size": 1476,
+      "sha256": "c2b6aa7303fb2d0ff1501b6caed34bd495ed843e6c00c1dd84676863a743b933",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 87,
+      "name": "ASSET_57_ANIM_BSSWIM_IDLE",
+      "filename": "0057_ASSET_57_ANIM_BSSWIM_IDLE.bin",
+      "size": 1636,
+      "sha256": "5f0c6a1255ecf33b0b0fc3473c16571293939fcd635340d70c9f09f0031b5bda",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 88,
+      "name": "ASSET_58_ANIM_BSSWIM_IDLE2",
+      "filename": "0058_ASSET_58_ANIM_BSSWIM_IDLE2.bin",
+      "size": 1868,
+      "sha256": "9a8773c49b5e7d0dbfc628e6630346153740e5a98e8c38f2779dadc621eaa002",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 89,
+      "name": "ASSET_59_ANIM_BSSLIDE_BACK",
+      "filename": "0059_ASSET_59_ANIM_BSSLIDE_BACK.bin",
+      "size": 144,
+      "sha256": "34e5cfde011ac35aa9270e8b4933c024d47e1c7b95b5f9e53368ea61d5292aa6",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 90,
+      "name": "ASSET_5A_ANIM_BSSLIDE_FRONT",
+      "filename": "005A_ASSET_5A_ANIM_BSSLIDE_FRONT.bin",
+      "size": 216,
+      "sha256": "01b9fe0b80c281dc6ab63309d7f10099399c98e0af8d90c76aba32227c484423",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 94,
+      "name": "ASSET_5E_ANIM_BSANT_IDLE",
+      "filename": "005E_ASSET_5E_ANIM_BSANT_IDLE.bin",
+      "size": 4720,
+      "sha256": "d362790e6a28820b7066fa247e70ae9c8674be13f015846cd823f03fe20088a5",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 95,
+      "name": "ASSET_5F_ANIM_BSANT_WALK",
+      "filename": "005F_ASSET_5F_ANIM_BSANT_WALK.bin",
+      "size": 964,
+      "sha256": "d22dae4a98dffbd734e0d6e10a27131bc6918ad01fe25f6593360ccac030e7e3",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 96,
+      "name": "ASSET_60_ANIM_BSANT_JUMP",
+      "filename": "0060_ASSET_60_ANIM_BSANT_JUMP.bin",
+      "size": 6840,
+      "sha256": "4d55325f9448358184c125d60e1718c8c8703abb4c8106feb6efb346af49bfa7",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 97,
+      "name": "ASSET_61_ANIM_BSBFLIP_EXIT",
+      "filename": "0061_ASSET_61_ANIM_BSBFLIP_EXIT.bin",
+      "size": 836,
+      "sha256": "5345aec7a4602fd897d6bb61af6b33ff513dfb847745bcc3ac4fd1b13f9c6260",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 102,
+      "name": "ASSET_66_ANIM_BSBTROT_OW",
+      "filename": "0066_ASSET_66_ANIM_BSBTROT_OW.bin",
+      "size": 2124,
+      "sha256": "e6d021c2cd888f9f227236ae7dbe745759698e72895578638da1c2f8ccd71e0f",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 104,
+      "name": "ASSET_68_ANIM_BSJUMP_TUMBLE",
+      "filename": "0068_ASSET_68_ANIM_BSJUMP_TUMBLE.bin",
+      "size": 484,
+      "sha256": "254f056818f36ef67908fb24c7e6475397c2c41826868128e81128d0c955cf66",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 105,
+      "name": "ASSET_69_ANIM_BSSURF",
+      "filename": "0069_ASSET_69_ANIM_BSSURF.bin",
+      "size": 2432,
+      "sha256": "5a429ab8277e89081162a71a6ba9494f96c62872dcbd02ce8380db358634e999",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 111,
+      "name": "ASSET_6F_ANIM_BSSTAND_IDLE",
+      "filename": "006F_ASSET_6F_ANIM_BSSTAND_IDLE.bin",
+      "size": 12316,
+      "sha256": "f9df06acf7e20bfb284b24aaca388c97db416a0b0884628e1f13ed5ea5d7d32b",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 114,
+      "name": "ASSET_72_ANIM_BSCARRY_IDLE",
+      "filename": "0072_ASSET_72_ANIM_BSCARRY_IDLE.bin",
+      "size": 1720,
+      "sha256": "dc1dbfc7b5ed8b804add1d70881822af54f11bd6b7099cf6d52a328e84317382",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 115,
+      "name": "ASSET_73_ANIM_BSCARRY_WALK",
+      "filename": "0073_ASSET_73_ANIM_BSCARRY_WALK.bin",
+      "size": 908,
+      "sha256": "c898edb7dbfd769ede5f10f36eb3df6be11599bbb9b9e142287b9b9eed65b0c7",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 119,
+      "name": "ASSET_77_ANIM_BSTIMEOUT",
+      "filename": "0077_ASSET_77_ANIM_BSTIMEOUT.bin",
+      "size": 6592,
+      "sha256": "068397c0e0a8ddf8414d2cf3d18ae351e8dcc33026c3b288772247afe6c270f6",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 149,
+      "name": "ASSET_95_ANIM_BSSTAND_KAZOOIE_PECK",
+      "filename": "0095_ASSET_95_ANIM_BSSTAND_KAZOOIE_PECK.bin",
+      "size": 7800,
+      "sha256": "2d741f6640ec51d0850ac2241994766dbc8e1c63d3c3e12919c6dca053bddfe6",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 160,
+      "name": "ASSET_A0_ANIM_BSPUMPKIN_WALK",
+      "filename": "00A0_ASSET_A0_ANIM_BSPUMPKIN_WALK.bin",
+      "size": 224,
+      "sha256": "8844b068a42329c1d03666d407c7cf89eedff34649ca84eeb1334b2a1d7a1af9",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 161,
+      "name": "ASSET_A1_ANIM_BSPUMPKIN_JUMP",
+      "filename": "00A1_ASSET_A1_ANIM_BSPUMPKIN_JUMP.bin",
+      "size": 252,
+      "sha256": "a6d6ed342ad9bbb0691276b11fd162076f5489811ad6e1da24b57f90a68747f1",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 176,
+      "name": "ASSET_B0_ANIM_BSJUMP_FALL",
+      "filename": "00B0_ASSET_B0_ANIM_BSJUMP_FALL.bin",
+      "size": 396,
+      "sha256": "b1c312a05c302bc256ac013fba356f4b7b8df959e44e453e36f4ddf60fe23028",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 177,
+      "name": "ASSET_B1_ANIM_BSCLIMB_IDLE_1",
+      "filename": "00B1_ASSET_B1_ANIM_BSCLIMB_IDLE_1.bin",
+      "size": 10348,
+      "sha256": "43bc068a033ed6675c292621816884e26bfc5460bc32e0a58020b30ae17dac0b",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 178,
+      "name": "ASSET_B2_ANIM_BSCLIMB_IDLE_2",
+      "filename": "00B2_ASSET_B2_ANIM_BSCLIMB_IDLE_2.bin",
+      "size": 3288,
+      "sha256": "6570ab3d042815feb09c7f20b6ab1d2cb5bb237088fe7207477901f5280404ab",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 185,
+      "name": "ASSET_B9_ANIM_BSSWIM_DIE",
+      "filename": "00B9_ASSET_B9_ANIM_BSSWIM_DIE.bin",
+      "size": 1456,
+      "sha256": "2523e257701327acecba31db396573a0c7d05bdae092ec8851322ae2b00620a0",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 204,
+      "name": "ASSET_CC_ANIM_BSFLY_BEAKBOMB_END",
+      "filename": "00CC_ASSET_CC_ANIM_BSFLY_BEAKBOMB_END.bin",
+      "size": 1164,
+      "sha256": "22c5543eb38e08cbecd189b5a888135bef6d7420a4ce17fa0aa34202731d8975",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 210,
+      "name": "ASSET_D2_ANIM_BSSPLAT",
+      "filename": "00D2_ASSET_D2_ANIM_BSSPLAT.bin",
+      "size": 15096,
+      "sha256": "9eebff4803270a7bf4274e5a9fe79d7190a8cb194a4f2dd11fbc55d94de8cd36",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 211,
+      "name": "ASSET_D3_ANIM_BSBFLY_BEAKBOMB_REBOUND",
+      "filename": "00D3_ASSET_D3_ANIM_BSBFLY_BEAKBOMB_REBOUND.bin",
+      "size": 1980,
+      "sha256": "17ca4bf4aad978d406d48a902b6e242988733d247695f300cb7004f6fe5f3e99",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 224,
+      "name": "ASSET_E0_ANIM_BSCROC_WALK",
+      "filename": "00E0_ASSET_E0_ANIM_BSCROC_WALK.bin",
+      "size": 1704,
+      "sha256": "3d659461e9d00fb14bbbebaf1efd1f5eec2054846fe407ed7e659cc69f17ed59",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 225,
+      "name": "ASSET_E1_ANIM_BSCROC_IDLE",
+      "filename": "00E1_ASSET_E1_ANIM_BSCROC_IDLE.bin",
+      "size": 9276,
+      "sha256": "2f9776896d26515c9efeb8033becc75393207392a877926053d2cea2a830e3e7",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 246,
+      "name": "ASSET_F6_ANIM_BSSTAND_PULL_KAZOOIE",
+      "filename": "00F6_ASSET_F6_ANIM_BSSTAND_PULL_KAZOOIE.bin",
+      "size": 13272,
+      "sha256": "60fc5562c1bc429e59085ad4db058a7eeeba67662515eacba8be1783d468a8b2",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 268,
+      "name": "ASSET_10C_ANIM_BSCROUCH_IDLE",
+      "filename": "010C_ASSET_10C_ANIM_BSCROUCH_IDLE.bin",
+      "size": 2576,
+      "sha256": "0ade73c41f67baabffc3e529e7f2100659867146355f091752c6f8cea248943a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 278,
+      "name": "ASSET_116_ANIM_BSCROUCH_NOINPUT",
+      "filename": "0116_ASSET_116_ANIM_BSCROUCH_NOINPUT.bin",
+      "size": 4220,
+      "sha256": "efeda4d5cd1cc63d4796c3b7d6b50c63fbf3baede351e924d374e358d44b7832",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 283,
+      "name": "ASSET_11B_ANIM_BSTHROW",
+      "filename": "011B_ASSET_11B_ANIM_BSTHROW.bin",
+      "size": 3444,
+      "sha256": "4bc6c669b0f65a0dc875184f7ed7d1f9127b0bbebc6ded7c96d7b3b331d45fd3",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 284,
+      "name": "ASSET_11C_ANIM_BSCROC_JUMP",
+      "filename": "011C_ASSET_11C_ANIM_BSCROC_JUMP.bin",
+      "size": 4668,
+      "sha256": "8e394cfb0123b198ed9ddb54d885d404300bd0abd9122815b3110e5e6aacf60d",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 285,
+      "name": "ASSET_11D_ANIM_BSCROC_BOUNCE",
+      "filename": "011D_ASSET_11D_ANIM_BSCROC_BOUNCE.bin",
+      "size": 3228,
+      "sha256": "15fc58ef79160398d2580dbfeac262973fbb47e6bbfa21eeb17a367f5cf087aa",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 286,
+      "name": "ASSET_11E_ANIM_BSCROC_DIE",
+      "filename": "011E_ASSET_11E_ANIM_BSCROC_DIE.bin",
+      "size": 1452,
+      "sha256": "7ed72d72f3ebd593f762690ec2d291961c1fda5f5fd675235ff2f518e3c03588",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 287,
+      "name": "ASSET_11F_ANIM_BSWALRUS_IDLE",
+      "filename": "011F_ASSET_11F_ANIM_BSWALRUS_IDLE.bin",
+      "size": 5368,
+      "sha256": "e637bd5f9bf1ea9f080ac179b573bf2c0e811e8b10c41017650329ceb4c31c6f",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 288,
+      "name": "ASSET_120_ANIM_BSWALRUS_WALK",
+      "filename": "0120_ASSET_120_ANIM_BSWALRUS_WALK.bin",
+      "size": 720,
+      "sha256": "ce3231559cd6414c6f441854cbedc1d16ee115aebc37384029dc0457f20ee167",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 289,
+      "name": "ASSET_121_ANIM_BSWALRUS_JUMP",
+      "filename": "0121_ASSET_121_ANIM_BSWALRUS_JUMP.bin",
+      "size": 1088,
+      "sha256": "f26259c71046597e5d4dcca79ffd06e9ca485b21f94b0629b88fcf7b20e2d16a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 290,
+      "name": "ASSET_122_ANIM_BSCROC_BITE",
+      "filename": "0122_ASSET_122_ANIM_BSCROC_BITE.bin",
+      "size": 2116,
+      "sha256": "85a6bd96e7f606a328b3c15d2e85b2da47c03061de2dc521755da87fa4c01dd0",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 291,
+      "name": "ASSET_123_ANIM_BSCROC_EAT_BAD",
+      "filename": "0123_ASSET_123_ANIM_BSCROC_EAT_BAD.bin",
+      "size": 9088,
+      "sha256": "9061b18f07b187627eecfc854f5d6432d7baedb75e1a7061f5cbfbd11506c9e9",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 329,
+      "name": "ASSET_149_ANIM_BSSPLAT",
+      "filename": "0149_ASSET_149_ANIM_BSSPLAT.bin",
+      "size": 984,
+      "sha256": "deaaf2b9c7c3789aee625c4fb94727be88ea36588c2677a542568464242804ea",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 330,
+      "name": "ASSET_14A_ANIM_BSREST_LISTEN",
+      "filename": "014A_ASSET_14A_ANIM_BSREST_LISTEN.bin",
+      "size": 5072,
+      "sha256": "5488683925c7238a8c3b209e071f81e9638342a3b89cfc6bc1889b23b24f6788",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 359,
+      "name": "ASSET_167_ANIM_BSREST_MOVE",
+      "filename": "0167_ASSET_167_ANIM_BSREST_MOVE.bin",
+      "size": 632,
+      "sha256": "7ffd5ad9ef4f3f24a96b7d7732d480cd566666544ab74a08d1af307c3eeb1c4e",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 392,
+      "name": "ASSET_188_ANIM_BSPUMPKIN_DIE",
+      "filename": "0188_ASSET_188_ANIM_BSPUMPKIN_DIE.bin",
+      "size": 496,
+      "sha256": "a1cf17aec97e07d652bfc00a6a9c6476b9afaa08eba2f25c758af410eb47b353",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 412,
+      "name": "ASSET_19C_ANIM_BSWALRUS_BOUNCE",
+      "filename": "019C_ASSET_19C_ANIM_BSWALRUS_BOUNCE.bin",
+      "size": 1000,
+      "sha256": "942d884052eb2407e0d3d93e27fb356dd6dbb1b59995a72158b254196191a46d",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 413,
+      "name": "ASSET_19D_ANIM_BSWALRUS_DIE",
+      "filename": "019D_ASSET_19D_ANIM_BSWALRUS_DIE.bin",
+      "size": 1028,
+      "sha256": "d990e0a041eea1d27789280cb0d7e5645d3e2b30f8ffc63167ab40496d251662",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 414,
+      "name": "ASSET_19E_ANIM_BSWALRUS_SLED",
+      "filename": "019E_ASSET_19E_ANIM_BSWALRUS_SLED.bin",
+      "size": 464,
+      "sha256": "e0c4193e62a3ed3989095669fa76ba807bdd34e3a45ba017a476bc90f19c7c3a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 415,
+      "name": "ASSET_19F_ANIM_BSWALRUS_SLED_JUMP",
+      "filename": "019F_ASSET_19F_ANIM_BSWALRUS_SLED_JUMP.bin",
+      "size": 1176,
+      "sha256": "3695ed687b8c6f5ee2d9698cf4e93f89595109a8f956053b897b3f7a2fd57a75",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 425,
+      "name": "ASSET_1A9_ANIM_BSWALRUS_LOSS",
+      "filename": "01A9_ASSET_1A9_ANIM_BSWALRUS_LOSS.bin",
+      "size": 536,
+      "sha256": "ea66de48710d4c4d2ddbf0011a10602e844a7569388f383c33b8f041d93f9a14",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 476,
+      "name": "ASSET_1DC_ANIM_BEE_FLY",
+      "filename": "01DC_ASSET_1DC_ANIM_BEE_FLY.bin",
+      "size": 1468,
+      "sha256": "4fb03d1da0c7031b72a37fa15c824729f9d23470cbfccc6369b860f7d93004fd",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 477,
+      "name": "ASSET_1DD_ANIM_BEE_WALK",
+      "filename": "01DD_ASSET_1DD_ANIM_BEE_WALK.bin",
+      "size": 1148,
+      "sha256": "9c91cd3bdbb65b9b29598794f0a5d0e33a90041a9eee880bc15d9c1be59042c0",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 478,
+      "name": "ASSET_1DE_ANIM_BEE_IDLE",
+      "filename": "01DE_ASSET_1DE_ANIM_BEE_IDLE.bin",
+      "size": 6480,
+      "sha256": "fcc978f043157dd3a865b9b10ff082106aefc39e44a62b9d71e7cb284026af0a",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 480,
+      "name": "ASSET_1E0_ANIM_BEE_OW",
+      "filename": "01E0_ASSET_1E0_ANIM_BEE_OW.bin",
+      "size": 1388,
+      "sha256": "a088c1506cc4b587ed7621e67e28cb58032f3c41dd0208e85b128dea9dd57979",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 481,
+      "name": "ASSET_1E1_ANIM_BEE_DIE",
+      "filename": "01E1_ASSET_1E1_ANIM_BEE_DIE.bin",
+      "size": 2056,
+      "sha256": "6b5c264669c76c03a0110128d986628b30c9d6c9e6d0e6c8ef5ea5d8dd239e44",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 482,
+      "name": "ASSET_1E2_ANIM_BEE_JUMP",
+      "filename": "01E2_ASSET_1E2_ANIM_BEE_JUMP.bin",
+      "size": 4868,
+      "sha256": "976db80ef38615dcfbf358daf3dee1567538a47c21b159c7dabb2247b9bfda7c",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 552,
+      "name": "ASSET_228_ANIM_BANJO_SLED",
+      "filename": "0228_ASSET_228_ANIM_BANJO_SLED.bin",
+      "size": 572,
+      "sha256": "4990928da7a77ce492ae581c0407108e75a3e3f77c5666fc9bc1649742086756",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 566,
+      "name": "ASSET_236_ANIM_BSPUMPKIN_REBOUND",
+      "filename": "0236_ASSET_236_ANIM_BSPUMPKIN_REBOUND.bin",
+      "size": 120,
+      "sha256": "166374f69c7b874bd77679d674522d70a4206f2d1f154f3ab072f85c5e160a94",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 641,
+      "name": "ASSET_281_ANIM_WISHYWASHY_DOOOH",
+      "filename": "0281_ASSET_281_ANIM_WISHYWASHY_DOOOH.bin",
+      "size": 28,
+      "sha256": "0d3b3916934c0dd20cce718898dfa1c27f0d4db509febfd4a3923025323be252",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 642,
+      "name": "ASSET_282_ANIM_BSJIG_NOTEDOOR",
+      "filename": "0282_ASSET_282_ANIM_BSJIG_NOTEDOOR.bin",
+      "size": 23100,
+      "sha256": "2349e3575b9ce41751c5ca18ed094d400b030cf80f96c06079955cfd859fb7dc",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 845,
+      "name": "ASSET_34D_MODEL_BANJOKAZOOIE_LOW_POLY",
+      "filename": "034D_ASSET_34D_MODEL_BANJOKAZOOIE_LOW_POLY.bin",
+      "size": 100264,
+      "sha256": "70c8cd03fbd70df07e0c95051d81c7916c8fba603a2be6f3877c2a13c4c047c7",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 846,
+      "name": "ASSET_34E_MODEL_BANJOKAZOOIE_HIGH_POLY",
+      "filename": "034E_ASSET_34E_MODEL_BANJOKAZOOIE_HIGH_POLY.bin",
+      "size": 162264,
+      "sha256": "aced6c76164664ef7331568e20a24bf5e146e7cacbaf667f035dca519d5ab2e5",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 847,
+      "name": "ASSET_34F_MODEL_BANJO_TERMITE",
+      "filename": "034F_ASSET_34F_MODEL_BANJO_TERMITE.bin",
+      "size": 22676,
+      "sha256": "3f69424cdc4e940e8bb9624177da8e5fc1898bb8115d53a30f8145763eef427d",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 854,
+      "name": "ASSET_356_MODEL_BANJO_WISHYWASHY",
+      "filename": "0356_ASSET_356_MODEL_BANJO_WISHYWASHY.bin",
+      "size": 22484,
+      "sha256": "2d1fa4715d7f4b25011518298817f74e65c6b0b97aa0483e7939f4127f6cea66",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 857,
+      "name": "ASSET_359_MODEL_BANJO_WALRUS",
+      "filename": "0359_ASSET_359_MODEL_BANJO_WALRUS.bin",
+      "size": 36236,
+      "sha256": "4b3de941aa3c9d123f4b75678e233f3a5a199fc362923287a9988efd1fa7abc2",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 866,
+      "name": "ASSET_362_MODEL_BANJO_BEE",
+      "filename": "0362_ASSET_362_MODEL_BANJO_BEE.bin",
+      "size": 17524,
+      "sha256": "97bbd42cc74ab32ee87da7c5e724d90196ed50a22f400aed9da9c4da5597e94c",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 879,
+      "name": "ASSET_36F_MODEL_BANJO_PUMPKIN",
+      "filename": "036F_ASSET_36F_MODEL_BANJO_PUMPKIN.bin",
+      "size": 17792,
+      "sha256": "676cd8e1f71f639ed2f4acb95abfe1af86c741a4f9607e6c51fdab6f14f03939",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 884,
+      "name": "ASSET_374_MODEL_BANJO_CROC",
+      "filename": "0374_ASSET_374_MODEL_BANJO_CROC.bin",
+      "size": 40080,
+      "sha256": "63d156bffe473a6fb6f72a5620bcfd104d229869a3a575715f8c812ab23d5de6",
+      "compressed": true,
+      "flags": 0
+    },
+    {
+      "id": 1142,
+      "name": "ASSET_476_SPRITE_BLUE_GLOW",
+      "filename": "0476_ASSET_476_SPRITE_BLUE_GLOW.bin",
+      "size": 4288,
+      "sha256": "d6dd666725839731918416e02d4a6b0b401f22d07a19e1160700792005eba6a0",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1143,
+      "name": "ASSET_477_SPRITE_YELLOW_GLOW",
+      "filename": "0477_ASSET_477_SPRITE_YELLOW_GLOW.bin",
+      "size": 4288,
+      "sha256": "6ba72957eb6e1f82902f8b4fe051d12383079cd6d125572682fb2c3656d337ca",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1408,
+      "name": "ASSET_580_SPRITE_RED_FEATHER",
+      "filename": "0580_ASSET_580_SPRITE_RED_FEATHER.bin",
+      "size": 21176,
+      "sha256": "f82fdb7e18a0a4d08fd9b485df3e4814c9d4af1c8962a7fa7af63bb9670ba77c",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1730,
+      "name": "ASSET_6C2_SPRITE_SMOKE_WHITE",
+      "filename": "06C2_ASSET_6C2_SPRITE_SMOKE_WHITE.bin",
+      "size": 41336,
+      "sha256": "b57873eebaef6b7a886f3d23f240cf832cc277fecdd9e7863adad2595262a139",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1732,
+      "name": "ASSET_6C4_SPRITE_SMOKE_YELLOW",
+      "filename": "06C4_ASSET_6C4_SPRITE_SMOKE_YELLOW.bin",
+      "size": 41336,
+      "sha256": "5538a7782902f32c44d169691322d1f48bb200fd9474639cdd19bb9bb2fd1a64",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1745,
+      "name": "ASSET_6D1_SPRITE_GOLDFEATHER",
+      "filename": "06D1_ASSET_6D1_SPRITE_GOLDFEATHER.bin",
+      "size": 21176,
+      "sha256": "710735510a8ab57dd6bfe9b160f0e6bff4389ebe979afcaafec16d2201f8aa16",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1750,
+      "name": "ASSET_6D6_SPRITE_MUSIC_NOTE",
+      "filename": "06D6_ASSET_6D6_SPRITE_MUSIC_NOTE.bin",
+      "size": 8408,
+      "sha256": "e9746c4f54a75a8ee3337c0dd2673f4f30161f03aa2ae4c634082a7dce25c6d9",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1751,
+      "name": "ASSET_6D7_SPRITE_BLUE_EGGS",
+      "filename": "06D7_ASSET_6D7_SPRITE_BLUE_EGGS.bin",
+      "size": 10256,
+      "sha256": "cee78220ac7b1738324fa70ba0ee53e397fe83d2afe44b75d7fbf8d8d842c9c1",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1811,
+      "name": "ASSET_713_SPRITE_SPARKLE_YELLOW",
+      "filename": "0713_ASSET_713_SPRITE_SPARKLE_YELLOW.bin",
+      "size": 4288,
+      "sha256": "1dab67505b668e055eb0d7ac89cffe3f144d163ebef198c26904c2db59b17d0b",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 1814,
+      "name": "ASSET_716_SPRITE_SPARKLE_WHITE",
+      "filename": "0716_ASSET_716_SPRITE_SPARKLE_WHITE.bin",
+      "size": 4288,
+      "sha256": "48fdbd13e37261d91ddd3f065b186058ce4cbdc196e977ee06907b40b367e8c3",
+      "compressed": true,
+      "flags": 1
+    },
+    {
+      "id": 2582,
+      "name": "ASSET_A16_DIALOG_LOCKUP_GRUNTY_RESPONSE",
+      "filename": "0A16_ASSET_A16_DIALOG_LOCKUP_GRUNTY_RESPONSE.bin",
+      "size": 83,
+      "sha256": "3e0d9ef3be0879d6d51fd2efa7496c4bcb0d611b116ca121b72724f82e4b3b3e",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 2596,
+      "name": "ASSET_A24_DIALOG_JUMP_PAD_DISCOVERED",
+      "filename": "0A24_ASSET_A24_DIALOG_JUMP_PAD_DISCOVERED.bin",
+      "size": 89,
+      "sha256": "a7d06b80895c54b94a755c46b3d8e91c46d7f4e81287d66e91ccfcb77db1b425",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 2597,
+      "name": "ASSET_A25_DIALOG_FLY_DISC_DISCOVERED",
+      "filename": "0A25_ASSET_A25_DIALOG_FLY_DISC_DISCOVERED.bin",
+      "size": 95,
+      "sha256": "77a39bcdd8fc440ed033ace469bd10eed7e299aba84e976b8b6d039320b41431",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 2885,
+      "name": "ASSET_B45_DIALOG_JIGGY_COLLECT_10",
+      "filename": "0B45_ASSET_B45_DIALOG_JIGGY_COLLECT_10.bin",
+      "size": 107,
+      "sha256": "3a359004ddc02f1d71c069903504cd40c52f0488aaa7bc00753afc50a0ddf901",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 3373,
+      "name": "ASSET_D2D_DIALOG_CLANKER_COLLECT_JIGGY",
+      "filename": "0D2D_ASSET_D2D_DIALOG_CLANKER_COLLECT_JIGGY.bin",
+      "size": 85,
+      "sha256": "865fb093352422df077f1faf6af1ce057bcff080b4b0388879a4c3ffaf71d9c8",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 3507,
+      "name": "ASSET_DB3_DIALOG_SNS_EGG_1_TEXT",
+      "filename": "0DB3_ASSET_DB3_DIALOG_SNS_EGG_1_TEXT.bin",
+      "size": 76,
+      "sha256": "7207932c639496548a5893abbc80e71a1c720ae2a4b76b9776a9a0890dc472f0",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 3509,
+      "name": "ASSET_DB5_DIALOG_ICE_KEY_TEXT",
+      "filename": "0DB5_ASSET_DB5_DIALOG_ICE_KEY_TEXT.bin",
+      "size": 76,
+      "sha256": "887eba89578e9343229e115df19aa5a08c69462becd0229f5863f7340b52b969",
+      "compressed": true,
+      "flags": 3
+    },
+    {
+      "id": 3671,
+      "name": "ASSET_E57_DIALOG_FIRST_JIGGY",
+      "filename": "0E57_ASSET_E57_DIALOG_FIRST_JIGGY.bin",
+      "size": 227,
+      "sha256": "8a27f2713484589d8aad163f10c58f663f861119185c64999679b3c377a746c0",
+      "compressed": true,
+      "flags": 3
+    }
+  ]
+}
