@@ -1,7 +1,8 @@
 from pathlib import Path
 import json,struct
 root=Path(__file__).resolve().parents[1]
-folder=root.parent/'inputs/bk_character_assets'
+import sys
+folder=Path(sys.argv[1]) if len(sys.argv)>1 else root/'.assets/bk_character_assets'
 manifest=json.loads((folder/'manifest.json').read_text())
 clips={}
 for a in manifest['assets']:

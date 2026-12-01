@@ -7,8 +7,16 @@ import struct,ctypes as C,subprocess,json,hashlib,base64,sys
 r=Path(__file__).resolve().parents[1]
 rom=Path(sys.argv[1]).read_bytes()
 assert hashlib.sha1(rom).hexdigest()=='1fe1632098865f639e22c11b9a81ee8f29c75d7a'
-subprocess.run(['cc','-std=c11','-O2','-fPIC','-shared','-Ithird_party/vadpcm','third_party/vadpcm/codec/decode.c','-o','build/libvadpcm.so'],cwd=r,check=True)
-l=C.CDLL(str(r/'build/libvadpcm.so'));l.vadpcm_decode.argtypes=[C.c_int,C.c_int,C.c_void_p,C.c_void_p,C.c_size_t,C.c_void_p,C.c_void_p]
+(r/'build').mkdir(exist_ok=True)
+import os
+if os.name=='nt':
+ # Windows: build the decoder DLL with clang-cl from Visual Studio (tools/vsenv.bat).
+ subprocess.run(['cmd','/c',str(r/'tools/vsenv.bat'),'clang-cl','/nologo','/O2','/LD','/Ithird_party/vadpcm','third_party/vadpcm/codec/decode.c','/Febuild/vadpcm.dll','/Fobuild/vadpcm_decode.obj','/link','/EXPORT:vadpcm_decode'],cwd=r,check=True,stdout=subprocess.DEVNULL)
+ lib=r/'build/vadpcm.dll'
+else:
+ subprocess.run(['cc','-std=c11','-O2','-fPIC','-shared','-Ithird_party/vadpcm','third_party/vadpcm/codec/decode.c','-o','build/libvadpcm.so'],cwd=r,check=True)
+ lib=r/'build/libvadpcm.so'
+l=C.CDLL(str(lib));l.vadpcm_decode.argtypes=[C.c_int,C.c_int,C.c_void_p,C.c_void_p,C.c_size_t,C.c_void_p,C.c_void_p]
 samples={};sounds={}
 for start,end,tbl,limit,bankbase in [(0xd846c0,0xd954b0,0xd954b0,0xea3eb0,0),(0xea3eb0,0xeade60,0xeade60,0xf19250,1001)]:
  ctl=rom[start:end]

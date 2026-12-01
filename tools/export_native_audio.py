@@ -1,6 +1,6 @@
 from pathlib import Path
 import json,base64,struct
-r=Path(__file__).resolve().parents[1];a=json.loads((r/'demo/audio.json').read_text());f=(r/'generated/native_audio_assets.c').open('w');f.write('#include "libbanjo_audio.h"\n#include <stddef.h>\n')
+r=Path(__file__).resolve().parents[1];a=json.loads((r/'demo/audio.json').read_text());f=(r/'generated/native_audio_assets.c').open('w',newline=chr(10));f.write('#include "libbanjo_audio.h"\n#include <stddef.h>\n')
 for i,(key,s) in enumerate(a['samples'].items()):
  s['symbol']='pcm'+str(i);raw=base64.b64decode(s['pcm']);values=struct.unpack('<'+'h'*(len(raw)//2),raw)
  f.write('static const int16_t '+s['symbol']+'[]={'+','.join(map(str,values))+'};\n')

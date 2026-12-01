@@ -30,3 +30,6 @@ tests/*.png
 # Models and sounds exported from the ROM (regenerate with tools/export_native_assets.py and tools/export_native_audio.py)
 generated/native_mesh_assets.c
 generated/native_audio_assets.c
+.deps/
+.assets/
+demo/

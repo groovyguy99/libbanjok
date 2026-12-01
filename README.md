@@ -10,6 +10,16 @@ Open `LibBanjo_Test.html` at the ZIP root in Opera GX, Chrome or Edge. It works 
 
 This build contains 771 verified original move/helper function bodies, 307 verified support bodies, seven character models (including Wishy-Washy), 114 animation clips, 70 RGBA textures and 463 decoded sound records. The original animation clock/markers, input counters, movement physics, interrupts, surface/sliding logic, eye timing, carrying/throwing, sled states and scripted character sequences execute in C. The CPU skinning and host audio mixer are new implementations, not the original N64 renderer or RSP mixer.
 
+## Quick start (Windows)
+
+Needs Python 3, Node.js, git and Visual Studio 2022 or newer ("Desktop development with C++" plus "C++ Clang tools").
+
+1. `python tools/setup.py "path/to/Banjo-Kazooie (USA).z64"` (once). It checks that the ROM is the US 1.0 version
+   (any byte order) and makes Banjo's models, animations and sounds from it in `generated/`.
+2. `build.bat` makes `build/banjo.dll` and the example hosts.
+
+Link `banjo.dll`, include the headers in `include/`, and see "Native integration" below.
+
 ## Playing the sandbox
 
 Choose Ground, Water, Flight, Climb, Spring, Boots, Trainers, Carry/throw, Walrus sled or Mumbo transform. The form dropdown switches directly between the five regular transformation forms. Switching scenarios resets resources.
@@ -66,4 +76,5 @@ Banjo-Kazooie decomp: `n64decomp/banjo-kazooie`, pinned `e8d31fa53645616fcac6e05
 
 ## Not in this repository
 
-This repository holds source only. The ROM and the exported model and sound data (`generated/native_mesh_assets.c`, `generated/native_audio_assets.c`) are not included. Make them from your own verified US 1.0 ROM with `tools/export_native_assets.py` and `tools/export_native_audio.py` before building.
+This repository holds source only. The ROM and the exported model and sound data (`generated/native_mesh_assets.c`,
+`generated/native_audio_assets.c`) are not included. `tools/setup.py` makes them from your own ROM.

@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,base64
 r=Path(__file__).resolve().parents[1]
-f=(r/'generated/native_mesh_assets.c').open('w');f.write('#include "mesh_assets.h"\n')
+f=(r/'generated/native_mesh_assets.c').open('w',newline=chr(10));f.write('#include "mesh_assets.h"\n')
 def num(x):
  s=format(float(x),'.9g');return s+('f' if '.' in s or 'e' in s else '.0f')
 def arr(name,typ,rows):f.write('static const '+typ+' '+name+'[]={\n'+',\n'.join(rows)+'\n};\n')
