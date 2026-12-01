@@ -1,14 +1,27 @@
-# LibBanjo development source — 0.7
+# libbanjok
 
-This folder is libbanjok. See PROGRESS.md for the Windows build, the transformation tests and the SM64CoopDX host in hosts/sm64coopdx.
+Banjo and Kazooie from *Banjo-Kazooie* (N64) as a drop-in library, the way
+[libsm64](https://github.com/libsm64/libsm64) packages Mario from *Super Mario 64*.
 
-For native SDK usage see the raw package’s top-level README.md. The browser sandbox described below is a separate earlier test. Version 0.7 corrects original texture scale/shift and addressing, and supplies standalone PCM mixer/host examples.
+Like libsm64, the character code is C built from the decompilation (`n64decomp/banjo-kazooie`): movement and
+physics, all 154 player states (walk, jump, Feathery Flap, Flap Flip, Talon Trot, Wonderwing, Beak Barge, Beak
+Buster, eggs, swimming, flying, climbing, carrying and throwing), the Mumbo transformations (termite, pumpkin,
+walrus, crocodile, bee), damage and animation. The models, animations, textures and sounds come from your own ROM:
+`tools/setup.py` reads them out once. The host game supplies collision, input and a camera direction, draws the
+triangles it gets back and plays the sounds it is told to.
 
-A playable experimental extraction of Banjo-Kazooie's character states into a native C library and WebAssembly. **This is not yet a complete, fidelity-verified replacement for libsm64.** All 154 entries in the original state table are registered; world-dependent branches still rely on the documented host boundary.
+No game data is in this repo. You need a Banjo-Kazooie (USA) 1.0 ROM.
 
-Open `LibBanjo_Test.html` at the ZIP root in Opera GX, Chrome or Edge. It works offline without installation. Click Sound or press a gameplay key to unlock audio. The browser test uses the native C mesh API and native decoded PCM data.
+## API
 
-This build contains 771 verified original move/helper function bodies, 307 verified support bodies, seven character models (including Wishy-Washy), 114 animation clips, 70 RGBA textures and 463 decoded sound records. The original animation clock/markers, input counters, movement physics, interrupts, surface/sliding logic, eye timing, carrying/throwing, sled states and scripted character sequences execute in C. The CPU skinning and host audio mixer are new implementations, not the original N64 renderer or RSP mixer.
+| libsm64 | libbanjok |
+|---|---|
+| `sm64_global_init(rom, texture_out)` | `tools/setup.py <ROM>` makes the assets; `bk_state_reset` starts Banjo |
+| `sm64_static_surfaces_load` | `bk_host_tick` asks the host for floor, water, pole and wall contacts (`include/libbanjo_host.h`) |
+| `sm64_mario_tick(id, inputs, state, geometry)` | `bk_host_tick` / `bk_state_input` + `bk_state_tick` (30 Hz), `bk_state_get` |
+| `sm64_set_mario_*` | `bk_state_hurt`, `bk_state_transform`, `bk_state_script`, `bk_state_item`, `bk_state_carry/throw` |
+| geometry buffers | `bk_mesh_build`, `bk_mesh_vertex_data`, `bk_mesh_draw_get`, `bk_mesh_texture_data` (RGBA8) |
+| `sm64_audio_tick` | `bk_state_event_get` sound events + `bk_audio_sound_pcm` samples; the host mixes them |
 
 ## Quick start (Windows)
 
@@ -20,24 +33,6 @@ Needs Python 3, Node.js, git and Visual Studio 2022 or newer ("Desktop developme
 
 Link `banjo.dll`, include the headers in `include/`, and see "Native integration" below.
 
-## Playing the sandbox
-
-Choose Ground, Water, Flight, Climb, Spring, Boots, Trainers, Carry/throw, Walrus sled or Mumbo transform. The form dropdown switches directly between the five regular transformation forms. Switching scenarios resets resources.
-
-- WASD/arrows move. Space jumps; press again in air for Feathery Flap.
-- Hold Shift, then Space: Flap Flip. X: claw, running roll or airborne peck.
-- Hold Shift, then X: Beak Barge. Tap C or Shift in air: Beak Buster.
-- Hold Shift, then E/Q: forward/backward eggs.
-- Hold Shift, then T/G: Talon Trot/Wonderwing; keep Shift held.
-- Water: X dives/uses fast strokes; Space uses A strokes or jumps at the surface.
-- Flight: W/S tilt, A/D turn, Space flaps, X uses Beak Bomb after its cooldown.
-- Climb: W/S moves up/down, A/D around pole, Space jumps off.
-- Carry: X throws. Crocodile: X bites. Bee: Space twice enters flight.
-- H applies damage; R resets; P pauses; V exits animation preview.
-- Drag to orbit; wheel to zoom. Basic gamepad stick/A/B/Z mapping is included.
-
-The animation explorer previews assets independently of gameplay coverage. The sandbox's blocks, enemies, projectiles, camera and collision solver are test-host code. Orange carry props are host geometry. Boggy's course, sled actors, full particles, NPC dialogue and map scripts are not recreated here.
-
 ## Native integration
 
 `include/libbanjo_states.h`: reset, input, contacts, 30 Hz tick, queries, interrupts, damage, resources, carrying and scripts.
@@ -46,7 +41,7 @@ The animation explorer previews assets independently of gameplay coverage. The s
 
 `include/libbanjo_mesh.h`: triangle vertices, draw ranges, texture IDs and RGBA8 bytes. Vertices are world-space, Y up, in native BK units. Each vertex has ten floats: XYZ, RGBA, normalized UV and a reserved float. Query state model scale/alpha/visibility and let the mesh API apply them.
 
-`include/libbanjo_audio.h`: PCM sample bytes and sound metadata. Sound events retain original pitch, scalar loudness and source start/update/stop lifecycle. The host must mix, loop and release sources; `demo/audio.js` provides a working WebAudio implementation. This is not original background sequence-music playback.
+`include/libbanjo_audio.h`: PCM sample bytes and sound metadata. Sound events retain original pitch, scalar loudness and source start/update/stop lifecycle. The host must mix, loop and release sources; This is not original background sequence-music playback.
 
 The runtime is a singleton with original global state, fixed 1/30-second simulation and no thread safety. Drain the 256-entry event queue every tick. Source headers describe the reduced experimental ABI. Private original symbols are prefixed through `generated/namespace.h` to avoid collisions when linked into another decomp.
 
@@ -58,17 +53,19 @@ cmake --build build-cmake -j
 ctest --test-dir build-cmake --output-on-failure
 ```
 
-For source regeneration: `python tools/build_states.py [absolute-path-to-zig]`. Zig additionally cross-builds Windows x64 and WebAssembly. Python 3 is required. Asset regeneration needs the user's verified US 1.0 ROM; see `tools/extract_assets.py`, `tools/export_animations.py`, `tools/export_audio.py`, and the native exporters. The raw ROM is not included. Existing generated assets suffice for CMake builds.
-
-Browser bundling requires Node, esbuild and gl-matrix: bundle `demo/main.js` to `demo/app.js`, then run `python tools/package_demo.py`. The release includes generated offline HTML so users do not need build tools.
+The assets are made by `tools/setup.py` (it runs `tools/export_rom_assets.py`); the state sources by `python tools/build_states.py`.
 
 ## Validation and limits
 
-See `research/ORIGINAL_STATE_PORT_05.md`, `docs/STATUS.json` and the JSON evidence in `research/`. Native regression tests, CMake independent-host test, browser gameplay/render/audio checks and ASan/UBSan stress checks were run. Windows binaries were cross-built and link-checked; they have not been executed on Windows here.
+Tested on Windows: the example hosts in `examples/` and Banjo running as a playable character in a Banjo-Tooie
+PC port (Tooie floor and wall collision, camera-relative movement, the Mumbo transformations, damage and sound).
+`docs/STATUS.json` lists what is covered.
 
-State registration and source-body verification do not establish full original-game behavior. The host currently uses simplified actors, fixed map/save queries and presentation adapters. Some particle parameters, camera requests, dialogue callbacks, world progression and audio fade controls remain reduced or unimplemented. Full world collision/material behavior and original-game trace comparisons are outstanding.
+The library is one Banjo at a time (a singleton with fixed 1/30-second ticks, not thread safe). Drain the
+256-entry event queue every tick. World-dependent parts are left to the host: actors, map and save queries,
+dialogue, camera requests and background music. Some particle effects are simplified.
 
-**An experimental SM64CoopDX v1.5.1 local-player adapter now exists in the separate SM64 test package.** It has been launched and smoke-tested in the Linux game. The Windows target is cross-built, with Windows execution still unverified. Full game-wide compatibility remains unfinished. See that package’s SM64_INTEGRATION.md. Version 0.6 additionally exposes original item adjustment and fixes the Windows raw-axis export.
+`hosts/sm64coopdx` holds an older experimental adapter for SM64CoopDX; see its SM64_INTEGRATION.md.
 
 ## Provenance
 
